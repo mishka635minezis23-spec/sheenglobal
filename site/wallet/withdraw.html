@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+
+	<head>
+		<meta charset="utf-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<title>Retrait</title>
+		<link rel="stylesheet" href="/static/css/style.css">
+		<link rel="stylesheet" href="/static/css/mui.min.css">
+		<link rel="stylesheet" href="/static/css/mui.loading.css">
+		<meta name="viewport" content="initial-scale=1, maximum-scale=1, width=device-width">
+		<style>
+				body {
+				background: linear-gradient(0deg, #ffffff 65%, #f8ffe7 100%) no-repeat;
+			}
+
+			.listView a.listItem {
+				background: #fff;
+				margin-bottom: 10px;
+				border-radius: 8px;
+				border: 1px solid #c0dc6f;
+			}
+
+			.appContent {
+
+				border-radius: 16px 16px 0 0;
+			}
+
+			.amewn p {
+				font-size: 20px;
+				font-weight: 500;
+			}
+
+			.weui_bg_money {
+				/* background: #fff; */
+				overflow: hidden;
+				padding-top: 30px;
+
+			}
+
+			.weui-grid {
+				width: 100%;
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+			}
+
+			.weui-grid__icons {
+				        color: #ffffff;
+				    font-size: 30px;
+				    font-weight: 700;
+			
+			}
+
+			.js_grid .weui-grid__label {
+			        color: #ffffff;
+			    margin: 0;
+			    font-weight: 700;
+			}
+
+			.weui_bg_money .js_grid:before {
+				background: none;
+			}
+
+			.sectionTitle .title h1 {
+				font-size: 18px;
+				color: #333;
+			}
+
+			.pmew h3,
+			.banyue {
+				color: #333;
+				font-size: 16px;
+				margin-top: 20px;
+			}
+
+			.btn {
+				position: absolute;
+				bottom: 10px;
+				left: 3%;
+				border-radius: 8px;
+				width: 94%;
+			}
+
+			.listView {
+				background: #fff;
+				border-radius: 10px;
+				margin-bottom: 16px;
+			}
+
+			.listView .listItem .text strong {
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+				    font-weight: 700;
+			}
+
+			.banyu {
+				background: #fff;
+				/* padding: 10px; */
+				margin-bottom: 10px;
+				border-radius: 8px;
+			}
+
+			.une {
+				background: url(/static/img/bgsb.png) no-repeat;
+				height: 137px;
+				background-size: 100%;
+				padding: 2px 14px;
+				/* border-radius: 10px; */
+			}
+
+			.lenw img {
+				width: 30px;
+			}
+
+			.overfloat {
+				position: fixed;
+				top: 0;
+				left: 0;
+				z-index: 9;
+				width: 100%;
+				height: 100%;
+				background-color: rgba(1, 1, 1, .5);
+				/*   display: none; */
+			}
+
+			.guize_html {
+				width: 100%;
+				height: auto;
+				border-radius: 10px 10px 0 0;
+				background-color: #fff;
+				color: #000;
+				text-align: center;
+				font-size: 12px;
+				margin: auto;
+				/* margin-top: 180px; */
+				padding-top: 10px;
+				position: absolute;
+				bottom: 0;
+				padding: 0 14px 14px;
+			}
+
+			.guize_html h4 {
+				font-size: 20px;
+				font-weight: 600;
+			}
+
+			.funding-record ul {
+				list-style-type: none;
+				padding: 0;
+				margin: 16px;
+				font-size: 14px;
+				font-weight: 600;
+			}
+
+			.prd {
+				display: flex;
+			}
+
+			.btnyu {
+				display: block;
+				margin: 10px auto;
+				height: 40px;
+				border-radius: 4px;
+				color: #fff;
+				text-align: center;
+				line-height: 40px;
+				cursor: pointer;
+				width: 100%;
+			}
+
+			.sigle-bank-item {
+				background: linear-gradient(0deg, #ffffff 65%, #f8ffe7 100%);
+				align-items: center;
+				border-radius: 6px;
+			}
+
+			.seny {
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+				margin-bottom: 10px;
+				font-size: 14px;
+			}
+
+			.van-checkbox img {
+				width: 30px;
+				margin: 0 16px;
+			}
+
+			.yno {
+				height: 30px;
+				line-height: 30px;
+				padding: 0 15px;
+				border-radius: 20px;
+				font-weight: 600;
+			}
+
+			.bank-card-title {
+				position: sticky;
+				top: 0;
+				z-index: 999;
+				background-color: #fff;
+				display: flex;
+				justify-content: center;
+				align-items: center;
+				height: 40px;
+				border-bottom: .02667rem solid #e6e6e6;
+			}
+
+			.bank-card-title img {
+				position: absolute;
+				top: 6px;
+				right: 0;
+				width: 30px;
+				margin-bottom: 10px;
+			}
+			.uyne{    align-items: center;border: 1px solid #ccc; margin: 10px;border-radius: 6px; padding-left: 6px;}
+			.uyne input{border: none;}
+			
+			.input-group {
+				position: relative;
+			}
+
+			.form-control {
+				border: 1px solid #e2e8f0;
+				border-radius: 12px;
+				padding: 15px 20px;
+				font-size: 1.1rem;
+				font-weight: 500;
+				transition: all 0.3s ease;
+				background: #f8fafc;
+			}
+
+			.form-control:focus {
+				border-color: #f29a02;
+				box-shadow: 0 0 0 3px rgba(255, 123, 84, 0.1);
+				background: white;
+			}
+
+			.input-group-text {
+			    background: #2fac0e;
+			    color: white;
+			    border: 2px solid #2fac0e;
+				border-radius: 0 12px 12px 0;
+				font-weight: 600;
+				padding: 12px 20px;
+			}
+
+			.btn-confirm {
+				border: none;
+				border-radius: 12px;
+				padding: 15px;
+				font-weight: 700;
+				font-size: 1.1rem;
+				color: white;
+				width: 100%;
+				transition: all 0.3s ease;
+				position: relative;
+				overflow: hidden;
+			}
+
+			.btn-confirm:hover {
+				transform: translateY(-2px);
+				box-shadow: 0 10px 25px rgb(242 154 2 / 30%);
+				border: 1px solid #f29a02;
+			}
+
+			.btn-confirm:active {
+				transform: translateY(0);
+			}
+
+			.btn-confirm::before {
+				content: '';
+				position: absolute;
+				top: 0;
+				left: -100%;
+				width: 100%;
+				height: 100%;
+				background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+				transition: left 0.5s;
+			}
+		</style>
+	</head>
+
+	<body>
+		<div class="appHeader">
+			<div class="left">
+				<a href="/" class="icon goBack">
+					<i class="icon ion-ios-arrow-back"></i>
+				</a>
+			</div>
+			<div class="pageTitle">Retrait</div>
+			<!--   <div class="right">
+            <a href="" class="link">record</a>
+        </div> -->
+		</div>
+		<div id="appCapsule" class="pb-2">
+
+			
+			
+				<div class="une">
+							<div class=" weui_bg_money mb-2">
+								<a href="javascript:;" class="weui-grid js_grid">
+
+									<p class="weui-grid__label text-left">
+										Solde du compte</p>
+									<div class="weui-grid__icons text-left pl-1">
+										283586.32</div>
+
+								</a>
+
+							</div>
+						</div>
+					<div class="appContent pb-0 mt-3">
+				<div class="banyue" style="margin-top: -80px;">
+				<form method="post" id="Withdraw-form">
+				
+				
+						<div class="input-group mt-1">
+								<input type="number" class="form-control" value=""
+									onkeyup="this.value = this.value.replace (/^\.|[^\d\.]/g, '')"
+									placeholder="Entrez le montant" name="money" min="0" max="3000000">
+								<span class="input-group-text button--blue">CDF</span>
+							</div>
+						
+						
+					
+						<input type="hidden" name="__token__" id="token" value="32cba837d66cb85648bcb5fc59472782">	
+					
+					
+						<div class="mt-0 mb-2" style="color: #888; padding:0 14px; ">
+							Frais Sigle: <a href=""
+								style="color: #333;"> 8 %</a>
+						</div>
+						
+			
+					
+					<div>
+					
+						<div class="banyue">
+							<div class="sectionTitle rune">
+								<div class="title">
+									<h1>Règles de retrait</h1>
+								</div>
+								<div class="contentBox">
+									<div class="contentBox-body" deep="3">
+									1.Temps de retrait: Illimité<br/>
+									2.Montant de retrait: Le retrait minimum est de 3 700 CDF, le retrait maximum est de 3 000 000 CDF.<br>
+									3.Des frais de 8% seront facturés sur chaque retrait, taxes incluses.<br>
+									4.Délai de retrait: Chaque retrait sera crédité dans les 72 heures.
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					
+				
+
+
+
+					
+			
+					<div>
+						<button  type="button"  data-form="Withdraw-form" onclick="TokenSubmit(this);" class="btn btn-primary btn-lg btn-block">
+							Retrait						</button>
+					</div>
+				</form>
+
+				</div>
+
+			</div>
+
+
+		</div>
+		<script src="/static/js/jquery-3.4.1.min.js"></script>
+		<script src="/static/js/app.js"></script>
+		
+
+<script src="/static/js/mui.min.en.js"></script>
+<script src="/static/js/base.en.js"></script>
+
+<script src="/static/js/mui.loading.js"></script>
+	
+</body>
+
+</html>

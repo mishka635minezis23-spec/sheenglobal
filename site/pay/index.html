@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+
+	<head>
+		<meta charset="utf-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<title>Recharge</title>
+		<link rel="stylesheet" href="/static/css/style.css">
+		<link rel="stylesheet" href="/static/css/mui.min.css">
+		<link rel="stylesheet" href="/static/css/mui.loading.css">
+		<meta name="viewport" content="initial-scale=1, maximum-scale=1, width=device-width">
+
+		<style type="text/css">
+			.quick_amount {
+				width: 100%;
+				height: 35px;
+				display: inline-table;
+			}
+
+			.quick_amount p.active {
+				border: #1d1e25 1px solid;
+				color: #fffffc;
+				border-radius: 4px;
+				background: #1d1e25;
+			}
+
+			.amewn span {
+				color: #999;
+			}
+
+			.amewn p {
+				font-size: 20px;
+				font-weight: 500;
+			}
+
+			.trasparent-input {
+				font-size: 16px;
+				line-height: 40px;
+				border: 0;
+				background-color: #fff;
+				display: block;
+				width: 100%;
+				border-radius: 30px;
+				color: #333;
+				border: 2px solid #394154;
+
+
+			}
+
+			.listView .listItem .text {
+				width: 100%;
+				color: #8D95A0;
+				font-size: 14px;
+			}
+
+			.text strong {
+				color: #7b7c7d;
+				font-weight: 500;
+				display: block;
+				overflow: hidden;
+				height: 30px;
+			}
+
+			.text span {
+				float: right;
+				color: #000;
+			}
+
+			.quick_amount p.active {
+				background: #009d7d;
+				color: white;
+				transform: translateY(-1px);
+				border-radius: 20px;
+				border: 1px solid #009d7d;
+			}
+
+			.banyue {
+				border: none;
+				border-radius: 20px;
+				padding-bottom: 20px;
+			}
+
+			.quick_method p {
+				display: inline-block;
+				text-align: left;
+				font-size: 16px;
+				line-height: 40px;
+				color: #394154;
+				margin: 10px 1%;
+				width: 47%;
+				background: #ffffff;
+				border-radius: 25px;
+				font-weight: 700;
+				border: 1px solid #fff;
+				padding-left: 10px;
+				background: #fbfbfb;
+				border: 1px solid rgb(211 211 211);
+			}
+
+			.quick_method p.active {
+				border: #2fac0e 1px solid;
+				color: #fff;
+				border-radius: 20px;
+				background: #2fac0e url(/static/img/ordero.svg) no-repeat right;
+				background-position-x: 96%;
+				background-size: 16px;
+			}
+
+			.banyu {
+				background: #fff;
+				/* padding: 10px; */
+				margin-bottom: 10px;
+				border-radius: 8px;
+			}
+
+			.une {
+				background: url(/static/img/re2.png) no-repeat;
+				height: 75px;
+				background-size: 100%;
+				padding: 2px 14px;
+			}
+
+			.uyne {
+				align-items: center;
+				border-bottom: 1px solid #ccc;
+				margin: 10px;
+				/* border-radius: 6px; */
+				padding-left: 6px;
+			}
+
+			.uyne input {
+				border: none;
+				font-size: 32px;
+			}
+
+			.info-card {
+				background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+				border: 1px solid #e2e8f0;
+				border-radius: 5px;
+				padding: 20px;
+				margin-bottom: 25px;
+				position: relative;
+				overflow: hidden;
+			}
+
+			.info-card::before {
+				content: '';
+				position: absolute;
+				top: 0;
+				left: 0;
+				width: 4px;
+				height: 100%;
+				background: #101828e8;
+			}
+
+			.info-item {
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+				margin-bottom: 12px;
+			}
+
+			.info-item:last-child {
+				margin-bottom: 0;
+			}
+
+			.info-label {
+				color: #64748b;
+				font-weight: 500;
+				display: flex;
+				align-items: center;
+			}
+
+			.info-label i {
+				margin-right: 8px;
+				color: #1570EF;
+			}
+
+			.info-value {
+				font-weight: 600;
+				color: #2c3e50;
+			}
+
+			.info-value.success {
+				color: #1570EF;
+			}
+
+			.form-group {
+				margin-bottom: 25px;
+			}
+
+			.form-label {
+				font-weight: 600;
+				color: #2c3e50;
+				margin-bottom: 12px;
+				display: flex;
+				align-items: center;
+			}
+
+			.form-label i {
+				margin-right: 8px;
+				color: #1570EF;
+			}
+
+			.input-group {
+				position: relative;
+			}
+
+			.form-control {
+				border: 1px solid #e2e8f0;
+				border-radius: 12px;
+				padding: 15px 20px;
+				font-size: 1.1rem;
+				font-weight: 500;
+				transition: all 0.3s ease;
+				background: #f8fafc;
+			}
+
+			.form-control:focus {
+				border-color: #f29a02;
+				box-shadow: 0 0 0 3px rgba(255, 123, 84, 0.1);
+				background: white;
+			}
+
+			.input-group-text {
+				background: #2fac0e;
+				color: white;
+				border: 2px solid #2fac0e;
+				border-radius: 0 12px 12px 0;
+				font-weight: 600;
+				padding: 12px 20px;
+			}
+
+			.btn-confirm {
+				border: none;
+				border-radius: 12px;
+				padding: 15px;
+				font-weight: 700;
+				font-size: 1.1rem;
+				color: white;
+				width: 100%;
+				transition: all 0.3s ease;
+				position: relative;
+				overflow: hidden;
+			}
+
+			.btn-confirm:hover {
+				transform: translateY(-2px);
+				box-shadow: 0 10px 25px rgb(242 154 2 / 30%);
+				border: 1px solid #f29a02;
+			}
+
+			.btn-confirm:active {
+				transform: translateY(0);
+			}
+
+			.btn-confirm::before {
+				content: '';
+				position: absolute;
+				top: 0;
+				left: -100%;
+				width: 100%;
+				height: 100%;
+				background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+				transition: left 0.5s;
+			}
+
+			.btn-confirm:hover::before {
+				left: 100%;
+			}
+
+			.quick_amount p {
+				background: #ecfdf5;
+				border: 1px solid #ecfdf5;
+				border-radius: 20px;
+				padding: 2px 10px;
+				color: #009966;
+				font-weight: 500;
+				font-size: 13px;
+				cursor: pointer;
+				float: left;
+				margin: 1%;
+				text-align: center;
+			}
+
+			.alert-info-custom {
+				background-color: #e3f2fd;
+				border: 1px solid #bbdefb;
+				border-radius: 8px;
+				color: #1976d2;
+			}
+
+			.ban {
+				background-size: 100% !important;
+				height: auto;
+				    background: linear-gradient(151deg, #5fc52d, #0d871e);
+				padding: 20px;
+			}
+
+			.funding-record-details {
+				background: #ffffff1a;
+				padding: 10px;
+				border-radius: 10px;
+				margin-bottom: 20px;
+				border: 1px solid #ffffff61;
+				position: relative;
+				overflow: hidden;
+			}
+
+			.binew {
+				display: flex;
+				justify-content: flex-start;
+
+			}
+
+			label {
+				font-size: 14px;
+				font-weight: 100;
+				margin-bottom: 0;
+				color: #fff;
+			}
+
+			.toe h3 {
+				color: #ffffff;
+				font-weight: 700;
+			}
+
+			.absolute {
+				position: absolute;
+				background: #ffffff26;
+				width: 100px;
+				height: 100px;
+				right: -21px;
+				top: -43px;
+				border-radius: 50%;
+				z-index: 0;
+			}
+		
+		</style>
+	</head>
+
+	<body>
+		<div class="appHeader">
+			<div class="left">
+				<a href="/" class="icon goBack">
+					<i class="icon ion-ios-arrow-back"></i>
+				</a>
+			</div>
+			<div class="pageTitle">Recharge</div>
+					
+		</div>
+		<div id="appCapsule" class="pb-2">
+			
+			<div class="appContent pb-0 mt-3">
+				<div class="banyue">
+					<form  method="post" id="pay-form">
+					
+						<label class="form-label">
+							<i class="bi bi-currency-dollar"></i>
+							Entrez le montant						</label>
+						<div class="input-group">
+							<input type="number" class="form-control" value=""
+								onkeyup="this.value = this.value.replace (/^\.|[^\d\.]/g, '')"
+								placeholder="Entrez le montant" name="money">
+							<span class="input-group-text button--blue">CDF</span>
+						</div>
+						
+						<div class="form-group">
+							<label>Choisissez le montant</label>
+							<div class="quick_amount ">
+																<p class="chen" data-item="159000"> 159000 CDF</p>
+															<p class="chen" data-item="169000"> 169000 CDF</p>
+															<p class="chen" data-item="179000"> 179000 CDF</p>
+															<p class="chen" data-item="199000"> 199000 CDF</p>
+															<p class="chen" data-item="850000"> 850000 CDF</p>
+															<p class="chen" data-item="1000000"> 1000000 CDF</p>
+															<p class="chen" data-item="1500000"> 1500000 CDF</p>
+															<p class="chen" data-item="2650000"> 2650000 CDF</p>
+															<p class="chen" data-item="3850000"> 3850000 CDF</p>
+														</div>
+						</div>
+
+						
+						<div class="form-group">
+							<label>Méthode de recharge</label>
+							<div class="quick_method">
+							
+														
+									<p class="chen active" data-type="MDAwMDAwMDAwMIGGp2sO0O0O">LDCI-1</p>
+							
+															</div>
+						</div>
+						<input type="hidden" name="type" id="pay_type" value="MDAwMDAwMDAwMIGGp2sO0O0O" >
+						<div class="mt-4">
+							<button type="button" data-form="pay-form" onclick="FormSubmit(this);" class="btn btn-primary btn-lg btn-block">
+								Recharge							</button>
+						</div>
+					</form>
+
+
+				</div>
+			</div>
+
+
+		</div>
+		<script src="/static/js/jquery-3.4.1.min.js"></script>
+		<script src="/static/js/app.js"></script>
+		<script src="/static/js/mui.min.en.js"></script>
+		<script src="/static/js/base.en.js"></script>
+		<script src="/static/js/mui.loading.js"></script>
+		<script>
+			var $amountInput = $('[type="number"]');
+			var amount = '';
+
+			$(".quick_amount p").off("click").on("click", function() {
+				amount = $(this).attr('data-item');
+				if (!$(this).hasClass('active')) {
+					$(this).addClass('active').siblings().removeClass('active');
+					$amountInput.val(amount);
+				} else {
+					$(this).removeClass('active');
+					$amountInput.val('');
+				}
+			})
+			
+			$(".quick_method p").off("click").on("click", function() {
+				$(this).addClass('active').siblings().removeClass('active')
+				$("#pay_type").val($(this).attr('data-type'));
+			})
+			
+			
+			$amountInput.on('input propertychange', function() {
+
+				if ($(this).val() !== $('.quick_amount p.active').text()) {
+					$('.quick_amount p').removeClass('active');
+				}
+			})
+		</script>
+
+	
+</body>
+
+</html>

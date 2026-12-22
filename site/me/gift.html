@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+
+	<head>
+		<meta charset="utf-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<title>Échange de récompense</title>
+		<link rel="stylesheet" href="/static/css/style.css">
+		<link rel="stylesheet" type="text/css" href="/static/css/mui.min.css">
+		<link rel="stylesheet" type="text/css" href="/static/css/mui.loading.css">
+		<meta name="viewport" content="initial-scale=1, maximum-scale=1, width=device-width">
+		<style>
+		.img-fluid {
+				width: auto !important;
+				height: auto;
+				margin: auto;
+				display: block;
+			}
+			.balance h3{color: #fff;}
+		</style>
+	</head>
+
+	<body class="mui-ios mui-ios-16 mui-ios-16-6">
+		<div class="appHeader">
+			<div class="left">
+				<a href="javascript:;" class="icon goBack">
+					<i class="icon ion-ios-arrow-back"></i>
+				</a>
+			</div>
+			<div class="pageTitle">Échange de récompense</div>
+		</div>
+
+		<div id="appCapsule" class="pb-2">
+
+			<div class="appContent  mtbe">
+				<div class="banyue p-2 mt-3">
+					<form method="post" id="gift-form">
+						
+						<div class="form-group ">
+							<label>Code de rachat de récompense</label>
+							<input type="text" name="code" class="form-control" placeholder="Code de rachat de récompense">
+						</div>
+							
+					
+						<input type="hidden" name="__token__" id="token" value="8934e7de49bcc0b07aa5d8c42338c3ee">
+						<div>
+							<button type="button" data-form="gift-form" onclick="TokenSubmit(this)" class="btn btn-primary btn-lg btn-block">
+								Confirmez						    </button>
+						</div>
+					</form>
+			
+			</div>
+		</div>
+		<script src="/static/js/jquery-3.4.1.min.js"></script>
+		<script src="/static/js/app.js"></script>
+		
+
+<script src="/static/js/mui.min.en.js"></script>
+<script src="/static/js/base.en.js"></script>
+
+<script src="/static/js/mui.loading.js"></script>
+
+	
+</body>
+
+</html>

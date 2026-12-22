@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+
+<html lang="en">
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<title>LDCI</title>
+		<link rel="stylesheet" href="/static/css/style.css">
+		<link rel="stylesheet" href="/static/css/slick.min.css">
+		<link rel="stylesheet" href="/static/css/main-css.css">
+		<link rel="stylesheet" href="/static/css/mui.min.css">
+		<meta name="viewport" content="initial-scale=1, maximum-scale=1, width=device-width">
+
+		<style type="text/css">
+			#appCapsule {
+				padding: 56px 0;
+			
+			   background: url(static/img/bg.png) no-repeat top center;
+			   	background-size: 100%;
+			}
+			.desc {
+				max-height: 300px;
+				overflow: auto;
+				text-align: center;
+				margin: 10px;
+				background: #fff;
+				border-radius: 8px;
+				margin-bottom: 20px;
+			}
+
+			.wrap {
+				    background: linear-gradient(151deg, #72d740, #1ba92f);
+				border-radius: 10px;
+			}
+
+			.aui-palace {
+				position: relative;
+				overflow: hidden;
+				border: 2px;
+				border-radius: 4px;
+				margin: 0 !important;
+
+			}
+
+			.aui-palace-grid {
+				position: relative;
+				float: left;
+				padding: 1px;
+				width: 29%;
+				box-sizing: border-box;
+				margin-bottom: 15px;
+				margin: 0;
+				margin: 2%;
+				border-radius: 8px;
+				background: #fff;
+			}
+
+			.aui-palace-grid-icon {
+				margin-right: 4px;
+			/* 	padding: 10px; */
+				padding-top: 0;
+				width: 50px;
+				height: 50px;
+				/* background-image: -webkit-linear-gradient(0deg, #76bc02 0, #f4a601 100%); */
+				background-image: -ms-linear-gradient(0deg, #76bc02 0, #f4a601 100%);
+				box-shadow: 2.5px 4.33px 15px 0 rgb(76 175 80 / 38%);
+				background: linear-gradient(151deg, #00b578, #00977e);
+				border-radius: 0 15px 15px 15px;
+
+			}
+
+			.aui-palace-grid-icon img {
+				display: block;
+				border: none;
+				margin: auto;
+				width: 100%;
+				padding: 10px;
+			}
+
+			.aui-palace-grid-text {
+				display: block;
+				text-align: left;
+				color: #fff;
+				font-size: 14px;
+				white-space: nowrap;
+				text-overflow: ellipsis;
+				overflow: hidden;
+			}
+
+			.aui-palace-grid-text h2 {
+				font-size: 18px;
+				font-weight: 600;
+				color: #000000;
+				margin-bottom: 0;
+				padding-top: 10px;
+			}
+
+			.collapse {
+				color: #000;
+			}
+
+
+			.contentBox h1 {
+				color: #ffe1aa;
+				font-size: 22px;
+				text-align: center;
+			}
+
+			.hifon h1 {
+				font-size: 24px;
+				font-weight: 700;
+				text-align: center;
+			}
+
+			.postCarousel .item .title {
+				color: #fff;
+			}
+
+			.view {
+				text-align: center;
+				background: #0cc993;
+				width: 80px;
+				margin: auto;
+				border-radius: 4px;
+				color: #fff;
+				margin-top: 10px;
+			}
+
+
+			.aboutd {
+				font-size: 20px;
+				font-weight: 700;
+			}
+
+			.bg-img {
+				background-repeat: no-repeat;
+				background-size: cover;
+			}
+
+			#tit {
+				height: auto;
+				width: 100%;
+				background: none;
+				border-radius: 10px;
+				white-space: nowrap;
+				display: flex;
+				overflow: auto;
+			}
+
+			#tit span {
+				float: left;
+				height: 34px;
+				line-height: 34px;
+				width: auto;
+				text-align: center;
+				margin: 4px;
+				color: #333;
+				margin: 4px;
+				background: #f8f9f9;
+				border-radius: 30px;
+				padding: 0 16px;
+			}
+
+			#tit span.select {
+				color: #fff;
+				background: linear-gradient(90deg, #82a4fd 0%, #d48ffa 100%);
+			}
+
+			.listView a.listItem {
+				background-image: none;
+			}
+
+			.ban {
+				padding: 67px 0 0;
+				background-size: 100%;
+			}
+
+			.homebane ul li {
+				float: left;
+				width: 50%;
+				list-style-type: none;
+				margin: 0;
+			}
+
+			.homebane ul li img {
+				width: 100%;
+			}
+
+			.choose-card {
+				padding: 20px;
+				background: #fff;
+				margin-bottom: 20px;
+				border-radius: 6px;
+			}
+
+			.choose-card h4,
+			.choose-card p {
+				color: #333 !important;
+			}
+
+			.postItem {
+				background: linear-gradient(90deg, #0073e7 0%, #0073e7 100%);
+			}
+
+			.postItem footer {
+				color: #fff;
+				background: #0160bf;
+			}
+
+			img[onload^="SVGInject("] {
+				visibility: hidden;
+			}
+
+			.contentBox {
+				background: #fff;
+				width: 100%;
+				padding: 6px;
+				border-radius: 4px;
+			}
+
+			.oumi img {
+				width: 100%;
+				border-radius: 4px;
+			}
+
+			.rune {
+				/* 		background: #fff; */
+				border-radius: 4px;
+				padding: 6px;
+			}
+
+
+			.itemList .item {
+				display: block !important;
+
+			}
+
+			.yue {
+				width: 31%;
+				padding: 0;
+			}
+
+			.yue .aui-palace-grid-text {
+				padding: 0 10px;
+			}
+
+			.yue .aui-palace-grid-text h2 {
+				background: #fff;
+				color: #333;
+				padding: 4px 0;
+				border-radius: 20px;
+			}
+
+
+
+			.overlay3 {
+				position: fixed;
+				top: 0;
+				left: 0;
+				z-index: 99999;
+				width: 100%;
+				height: 100%;
+				background: rgba(0, 0, 0, .7);
+				overflow: hidden;
+				display: none;
+			}
+
+			.overlay3 .note-img-wrap {
+				display: block;
+		
+				align-items: center;
+				justify-content: center;
+				height: 50px;
+				background-size: 100%;
+
+			}
+
+			.overlay3 .wdi {
+				display: flex;
+				justify-content: space-around;
+				background: #458aff;
+				padding: 10px;
+			}
+
+			.overlay3 .wdi a {
+				/* 	background: #fff; */
+				padding: 10px 20px;
+				border-radius: 8px;
+				display: flex;
+				align-items: center;
+				width: 48%;
+				margin: 0 1%;
+
+			}
+
+			.overlay3 .wdi a p {
+				margin-bottom: 0;
+				color: #fff;
+				padding-top: 5px;
+				padding-left: 6px;
+			}
+
+			.overlay3 .wdi a img {
+				display: block;
+				width: 49px;
+				background: #fff;
+				padding: 4px;
+				border-radius: 50%;
+				height: 50px;
+			}
+
+			.delm {
+				padding: 14px 0;
+				/*    background: #1567f1; */
+			}
+
+			.overlay3 .desc img {
+				width: 50%;
+			}
+
+
+			.guize_html {
+				width: 90%;
+				height: auto;
+				border-radius: 4px;
+				background-color: #fff;
+				color: #000;
+				text-align: center;
+				font-size: 12px;
+				margin: auto;
+				margin-top: 100px;
+				/* 		padding-bottom: 20px; */
+			}
+
+			.guize_html p {
+				font-size: 12px;
+				padding: 0 16px;
+				text-align: left;
+				text-indent: 2em
+			}
+
+			.guize_html_nei {
+				color: #0e1a32;
+
+				overflow-y: auto;
+				max-height: 300px;
+				height: 300px;
+				display: block;
+				overflow-y: scroll;
+			}
+
+			.btnyu {
+				display: block;
+				margin: 10px auto;
+				height: 40px;
+				border-radius: 0 0 4px 4px;
+				background-color: #60ba74;
+				color: #fff;
+				text-align: center;
+				line-height: 40px;
+				cursor: pointer;
+			}
+
+			.overfloat {
+				position: fixed;
+				top: 0;
+				left: 0;
+				z-index: 9;
+				display: none;
+				width: 100%;
+				height: 100%;
+				background-color: rgba(1, 1, 1, .5)
+			}
+
+			.guize_html img {
+				width: 75px;
+				margin-top: -30px;
+				background: #182730;
+				border-radius: 50%;
+			}
+
+			.jone img {
+				width: 100%;
+			}
+
+			.pageTitle img {
+				width: 94px;
+				/* border-radius: 10px; */
+				/* background: #fff; */
+				padding: 4px;
+			}
+
+			.itemList .item .image img {
+				width: 100%;
+				border-radius: 6px;
+			}
+
+			.aui-palace-enw {
+				position: relative;
+				float: left;
+				padding: 16px;
+				width: 48%;
+				box-sizing: border-box;
+				margin: 1%;
+				border-radius: 8px;
+					display: flex;
+				align-items: center;
+				background: #fff;
+				box-shadow: 0 .125rem .25rem rgba(0, 0, 0, .075) !important;
+				    justify-content: space-between;
+			}
+
+			.yue div,
+			.aui-palace-enw div {
+				padding: 0;
+			}
+
+			.rin img {
+			width: 50px;
+			    padding: 0;
+			}
+
+			.aui-palace-enw img {}
+
+			.yue {
+				border-radius: 10px;
+				width: 28%;
+				margin: 2.6%;
+			}
+
+			.appHeader {
+				justify-content: space-between;
+				padding: 0 10px;
+	
+			}
+
+			.eniw img {
+				width: 26px;
+				height: 26px;
+			}
+
+			.biny {
+				border-radius: 8px;
+				display: flex;
+				flex-direction: row;
+				align-items: center;
+				padding: 4px 10px;
+				margin: 6px 0px;
+				background: #fff;
+			}
+
+			.biny img {
+
+				width: 24px;
+				margin-right: 3px;
+				background: fff;
+				border-radius: 50%;
+				padding: 3px;
+			}
+
+			.str_wrap {
+				overflow: hidden;
+				width: 100%;
+				font-size: 12px;
+				line-height: 16px;
+				position: relative;
+				white-space: nowrap;
+			}
+
+			.str_move {
+				white-space: nowrap;
+				position: absolute;
+				top: 0;
+				left: 0;
+				cursor: move;
+				padding: 9px 12px;
+				color: #ff6e26;
+				font-size: 14px;
+			}
+
+			.biny a {
+				color: #000;
+				font-weight: 600;
+			}
+
+			.eniw {
+				align-items: center;
+				position: absolute;
+				right: 4px;
+			}
+
+			.-dark:focus {
+				border-color: #80bdff;
+			}
+
+			.text img {
+				width: 100%;
+			}
+
+			.pickout {
+				background: #957e84;
+				font-size: 14px;
+				padding: 0;
+			}
+
+			.form-control:focus {
+				color: #000;
+				background: #957e84;
+
+			}
+
+			/* 	.pickout option{background: #fff;} */
+			.pageTitle {
+				display: block;
+				margin: auto;
+			}
+
+			.productsall li {
+				position: relative;
+				width: 48%;
+				float: left;
+				margin: 1%;
+			}
+
+			.productsall li {
+				list-style-type: none;
+				padding: 0;
+				background: #ffffff;
+				border-radius: 10px;
+				padding: 8px;
+				margin-bottom: 10px;
+				box-shadow: 0 .125rem .25rem rgba(0, 0, 0, .075) !important;
+			}
+
+			.pctop {
+				width: 97px;
+				height: 100px;
+				position: relative;
+				margin: auto;
+				padding-top: 20px;
+			}
+
+			.proh h2 {
+				color: #000000;
+				font-size: 13px;
+				height: 20px;
+				line-height: 20px;
+				font-weight: 600;
+			}
+
+			.proh h3 {
+				color: #c18915;
+				font-size: 16px;
+				font-weight: 600;
+			}
+
+			.productsall {
+				white-space: nowrap;
+			}
+
+			.viwe {
+				background: #ff8f00;
+				text-align: center;
+				padding: 4px 18px;
+				border-radius: 20px;
+				margin-top: 6px;
+				display: inline-block;
+				float: right;
+			}
+
+			.viwe a {
+				display: block;
+				color: #fff;
+				font-size: 12px;
+			}
+
+			.proh {
+				text-align: left;
+			}
+
+			.one {
+				position: absolute;
+				top: 5px;
+				left: 5px;
+				background: #FF5722;
+				color: #fff;
+				padding: 0px 10px;
+				border-radius: 15px;
+				font-size: 12px;
+				z-index: 99;
+			}
+
+			.tooltip {
+				opacity: 1;
+			}
+
+			.dinw {
+				width: 70px;
+				margin: auto;
+				margin-top: -30px;
+				display: block;
+				background: #fff;
+				border-radius: 50%;
+				padding: 4px;
+			}
+
+			.pcyu {
+				display: inline-block;
+				width: 100%;
+			}
+
+			.single-delivery {
+				position: relative;
+				padding-left: 50px;
+
+				padding-top: 1px;
+				padding-bottom: 1px;
+
+
+			}
+
+			.single-delivery i {
+				display: inline-block;
+
+				width: 50px;
+				height: 50px;
+				border-radius: 50%;
+				font-size: 30px;
+				text-align: center;
+				position: absolute;
+				left: 0;
+				top: 10px;
+				-webkit-transition: all 0.5s;
+				transition: all 0.5s;
+			}
+
+			.single-delivery i img {
+				width: 100%;
+			}
+
+			.single-delivery h3 {
+				font-size: 16px;
+				margin-top: 10px;
+				margin-left: 10px;
+				font-weight: 700;
+			}
+
+			.single-delivery p {
+				font-size: 12px;
+				margin-left: 10px;
+				margin-bottom: 8px;
+			}
+
+			.delivery-area {
+				background: #fff;
+				border-radius: 10px;
+				padding: 10px;
+				margin-top: 10px;
+			}
+
+			.about-title-area {
+				background: #fff;
+			}
+
+			.about-content-area {
+				background: #fff;
+			}
+
+			.poe {
+				position: relative;
+			}
+
+			.poe h1 {
+				position: absolute;
+				top: 40px;
+				color: #8BC34A;
+				font-size: 20px;
+				text-align: center;
+				display: block;
+				width: 100%;
+				font-weight: 800;
+			}
+
+			.poe p {
+				position: absolute;
+				top: 70px;
+				color: #fff;
+				text-align: center;
+				    padding: 10px;
+			}
+
+			#block-text-autoplay-video__play {
+				padding: 10px;
+				border-radius: 6px;
+			}
+
+			.about-title h2 {
+				font-size: 24px;
+				font-weight: 700;
+			}
+
+			.about-title-area {
+				border-radius: 10px;
+			}
+
+			.imew {
+				width: 60%;
+				margin: auto;
+			}
+			.cwne{background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);color: #fff;	border-radius: 10px; font-size: 14px;}
+			.cwne .d-flex{justify-content: space-between; align-items: center;}
+			.cwne  p{margin-bottom: 0;}
+			.cwne button{height: 40px; background: #fff; border: none; border-radius: 10px;    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.16);}
+			.cwne img{    background: #ffffff2b;padding: 10px;border-radius: 9px;margin-right: 10px;width: 43px;}
+    .rin .aui-palace-grid-icon{ margin: auto; text-align: center; background: none;border-radius: 0;     box-shadow: none;}
+	.rin  h2{text-align: center; font-size: 14px;padding-top: 6px;}
+	.live{padding: 10px;}
+
+		</style>
+
+	</head>
+
+	<body class="mui-ios mui-ios-16 mui-ios-16-6">
+		<div class="appHeader">
+			<div class="pageTitle">
+				<img src="/static/img/logo-two.png">
+			</div>
+		
+		</div>
+
+		<div id="appCapsule">
+			<div class="appContent">
+				<section class=" home-section">
+					<div class="home-slider slick-default theme-dots">
+														<a href="javascript:;">
+								<div>
+									<div class="slider-box">
+										<img src="/uploads/20260301/a7472d432429465cd55226c120b0c82b.jpg" class="img-fluid bg-img" alt="">
+
+									</div>
+								</div>
+								</a>
+															<a href="javascript:;">
+								<div>
+									<div class="slider-box">
+										<img src="/uploads/20260301/65ccb281501b193b82a84c17409f0dfb.jpg" class="img-fluid bg-img" alt="">
+
+									</div>
+								</div>
+								</a>
+															<a href="javascript:;">
+								<div>
+									<div class="slider-box">
+										<img src="/uploads/20260309/db87a02b6ac87c86abf3d8d49d527322.jpg" class="img-fluid bg-img" alt="">
+
+									</div>
+								</div>
+								</a>
+							
+
+					</div>
+				</section>
+				
+				
+				<div class="biny">
+					<img src="/static/img/25.png" class="shadow" alt="">
+					<div class="jq22 str_wrap" style="height: 34px;">
+						<div class="str_move str_origin" style="left: -604.35px;">
+							<a href="javascript:;"></a>
+						</div>
+					</div>
+					<img class="ale" src="/static/img/rightds.png">
+				</div>
+				<div class="sectionTitle mb-2 ">
+
+					<div class="aui-palace mt-1 mb-1">
+						<a href="/pay/index" class="aui-palace-enw" style="border-top: 4px solid #d16071;"  >
+							<div class="aui-palace-grid-icon" style="    background: linear-gradient(151deg, #d16071, #9810fa);" >
+								<img src="static/img/recharge.svg" alt="">
+							</div>
+							<div class="aui-palace-grid-text">
+								<h2>Recharge</h2>
+							</div>
+						</a>
+						<a href="/wallet/withdraw" class="aui-palace-enw" style="border-top: 4px solid #ffa000;" >
+							<div class="aui-palace-grid-icon" style="background: linear-gradient(151deg, #ffad00, #ff7500);" >
+								<img src="static/img/withdraw.svg" alt="">
+							</div>
+							<div class="aui-palace-grid-text">
+								<h2>Retrait</h2>
+							</div>
+						</a>
+					</div>
+				</div>
+				<div class="sectionTitle mb-1 ">
+					<div class="title">
+						<h1>Service</h1>
+					</div>
+					<div class="aui-palace mt-1 mb-1 rin">
+						<a href="/me/friends" class="aui-palace-grid live shadow ">
+							<div class="aui-palace-grid-icon">
+								<img src="/static/img/homecoi_1.png" alt="">
+							</div>
+							<div class="aui-palace-grid-text">
+								<h2>Référez-vous Amis</h2>
+							</div>
+						</a>
+						
+						
+					
+						<a href="/me/gift" class="aui-palace-grid live shadow ">
+						
+							<div class="aui-palace-grid-icon">
+								<img src="/static/img/homecoi_4.png" alt="">
+							</div>
+							<div class="aui-palace-grid-text">
+								<h2>Cadeau</h2>
+							</div>
+						</a>
+						<a href="/message/article/170" class="aui-palace-grid live shadow ">
+							<div class="aui-palace-grid-icon">
+								<img src="/static/img/homecoi_3.png" alt="">
+							</div>
+							<div class="aui-palace-grid-text">
+								<h2>Agent VIP</h2>
+							</div>
+						</a>
+
+					</div>
+
+				</div>
+
+				
+
+
+			
+
+
+				<div class="sectionTitle mb-1">
+
+					<div class="itemList">
+
+						<div class="item">
+							
+							<div class="text">
+							<p></p><p><span style="font-family: Cambria;"><strong style=""><span style="font-size:18pxcolor:#00b050color:#00b050font-size:18px"></span></strong></span></p><p><strong style=""><span style="font-size: 18px; color: rgb(0, 176, 80);font-family:arial black, avant garde"></span></strong></p><p style="white-space: normal;"><strong><img src="https://www.ldcition.com/uploads/20260309/e79b34709a5d60de7794613d5cdd74ce.png"/></strong></p><p style="white-space: normal;"><strong><span style="color:#c00000;font-size:18px">À propos de nous</span></strong></p><p style="white-space: normal;"><strong>Fondée en 1851, LDCI est une entreprise leader mondiale du commerce et de la transformation des produits agricoles, présente sur l'ensemble de la chaîne de valeur, de la production à la consommation.</strong></p><p style="white-space: normal;"><strong>Dépuis près de 170 ans, nous approvisionnons direction auprès des producteurs agricoles, que nous transportons, transformons et distribuons à nos clients et consommateurs du monde entier. Nous collaborons avec de nombreux partenaires, des petits exploitants agricoles aux multinationales, et nous engageons à édir des partenariats mutuels avantageux.</strong></p><p><img src="https://www.ldcition.com/uploads/20260226/8b740a0e9506edddeb03c06e6754ae69.png"/></p><p><strong></strong></p><p><strong><span style="color:#c00000;font-size:18px">Activité principale</span></strong></p><p>Nous nous engageons à nous approvisionner, transformer, transporter et vendre des produits agricoles (cultures vivrières, cultures de rente, légumineuses, fruits, produits aquatiques, produits laitiers, plantes médicinales, etc.) à échelle internationale.</p><p><img src="https://www.ldcition.com/uploads/20260424/18d7b0a1cb438724100316169c0d9f01.png"/></p><p><strong><span style="color:#c00000;font-size:18px">Notre vision</span></strong></p><p><strong>Animés par notre mission de créer une valeur équitable et durable, nous efforts de réaliser notre vision d'entreprise : bâtir un avenir sûr et durable, en contributant aux efforts internationaux visant à garantir les moyens de subsistance d'une population croissance.</strong></p><p><strong>À cette fin, nous transformons pour intégrale avantage la chaîne de valeur agricole, en collaborant avec nos prestataires et nos clients via Internet afin de faire le parcours des produits, de la production à la consommation, plus durable et traçable. Nous répondons ainsi aux attentes de nos clients et consommateurs tout en servant au maximum l'environnement dont nous dépendons.</strong></p><p><img src="https://www.ldcition.com/uploads/20260301/f8d564fb80e6df4d023549dfcfaef50d.png"/></p><p><strong><span style="color:#c00000;font-size:18px">Développer</span></strong></p><p><strong>La République démocratique du Congo possède un potentiel agricole considerable, et le marché agricole est essentiel à son économie. LDCI a fait son entrée officielle sur le marché agricole congolais en juillet 2024 avec la signature d'un accord et joue un rôle clé dans la promotion du marché agricole et le développement économique de certaines régions du pays.</strong></p>							</div>
+
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- * appCapsule -->
+			<section class="panel-space"></section>
+
+
+
+
+
+
+			
+
+		<div class="appBottomMenu">
+				<div class="item  active">
+					<a href="/">
+						<p>
+														<img src="/static/img/Component-1_1.png" alt="">
+														<span>Accueil</span>
+						</p>
+					</a>
+				</div>
+				<div class="item ">
+					<a href="/product/index">
+						<p>
+														<img src="/static/img/Component-2.png" alt="">
+														<span>Investir</span>
+						</p>
+					</a>
+				</div>
+				
+				<div class="item">
+					<a href="https://chat.ldcition.cc/?token=agt_186b9hlvlumsfzjx2p&uid=577033">
+						<p>
+							
+							<img src="/static/img/Component-5.png" alt="">
+							
+							<span>Service</span>
+						</p>
+					</a>
+				</div>
+
+				<div class="item ">
+					<a href="/me/team">
+						<p>
+															<img src="/static/img/Component-3.png" alt="">
+														<span>Équipe</span>
+						</p>
+					</a>
+				</div>
+
+				<div class="item ">
+					<a href="/me/index" class="icon toggleSidebar">
+						<p>
+															<img src="/static/img/Component-4.png" alt="">
+													
+							<span>Moi</span>
+						</p>
+					</a>
+				</div>
+			</div>
+		
+						<script
+			  src="https://chat.ldcition.cc/entry-badge.js"
+			  data-token="agt_186b9hlvlumsfzjx2p"
+			  data-uid="577033"
+			  data-widget-base="https://chat.ldcition.cc"
+			  data-api-base="https://api.ldcition.cc"
+			></script>
+			
+			
+
+			<div class="overlay3" style="font-weight: 700;">
+          	<div class="wrap">
+          		<div class="content">
+          			<div class="note-img-wrap no-btn">
+          				<div class="">
+          					<div class="text-center delm">Platform Notification          					</div> <img src="/static/img/hin1.png" class="close">
+          				</div>
+          			
+          				
+          				
+          			</div>
+          			<div class="desc">
+          				          			</div>
+          		</div>
+          	</div>
+			</div>
+
+			<script src="/static/js/jquery-3.4.1.min.js"></script>
+
+			<script src="/static/js/svg-inject.min.js"></script>
+			<script src="/static/js/slick.min.js"></script>
+			<script src="/static/js/owl.carousel.min.js"></script>
+			
+		
+		<!-- 	<script type="text/javascript" src="/static/js/superVideo.js"></script> -->
+
+
+
+		
+
+			<script src="/static/js/jquery.liMarquee.js"></script>
+			<script>
+				$(function() {
+					$('.jq22').liMarquee({});
+				});
+				
+				
+				var isview = 0;
+
+				if (isview == 1) {
+					$(".overlay3").show();
+				}
+				
+				$('.close').click(function() {
+					$(".overlay3").hide();
+				});
+				
+				
+				
+				
+				
+				$('#lang').change(function(){
+					
+					location.href='/?lang='+$(this).val();
+				
+				})
+				
+			</script>
+			
+
+       
+
+			<script type="text/javascript">
+				$('.home-slider').slick({
+					infinite: true,
+					slidesToShow: 1,
+					slidesToScroll: 1,
+					centerMode: true,
+					centerPadding: '30px',
+					// dots: true,
+					arrows: false,
+					autoplay: true,
+					autoplaySpeed: 3000
+				});
+
+				$('#tit span').click(function() {
+					var i = $(this).index();
+					$(this).addClass('select').siblings().removeClass('select');
+					$('#con li').eq(i).show().siblings().hide();
+				});
+				
+				
+				$(function() {
+					var video = $("#my-video");
+				
+					$('#my-video').click(function() {
+						playAndPause();
+					});
+				
+					$('.play-one').click(function() {
+						playAndPause();
+					});
+				
+				
+					function playAndPause() {
+						if (video[0].paused || video[0].ended) {
+							video[0].play();
+							$('.play-one').hide();
+						} else {
+							video[0].pause();
+							$('.play-one').show();
+						}
+					}
+				});
+			</script>
+			
+			
+			
+
+			<!-- 	<script type="text/javascript">
+				$('.postCarousel').owlCarousel({
+					margin: 20,
+					loop: true,
+					stagePadding: 40,
+					items: 2,
+					dots: false,
+				});
+			</script> -->
+
+			<!-- 		<script>
+				
+
+
+				$(".yue").click(function() {
+
+					mui.alert('Coupon ends');
+					return false;
+					var percent = $(this).attr('data-id');
+					var z = 100 - percent;
+					mui.alert('Obtained through the lucky draw, purchase products ' + z + '% off');
+
+				})
+
+
+				var isview = 0;
+
+				if (isview == 1) {
+					$("#gui_kai").show();
+				}
+
+				$('#g_close').click(function() {
+					$("#gui_kai").hide();
+				});
+			</script> -->
+
+
+
+
+		</div>
+
+
+	</body>
+</html>

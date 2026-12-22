@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en" style="font-size: 35.8px;">
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+		<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+		<meta http-equiv="X-UA-Compatible" content="ie=edge">
+		<title>Tirage au sort</title>
+		<link rel="stylesheet" href="/static/nine/css/index.css?2">
+		<link rel="stylesheet" href="/static/css/mui.min.css">
+		<style>
+			.activity-amin {
+				    height: 4.8rem;
+				margin-top: 0.2rem;
+			    border: 0.16rem solid #fec937;
+				border-radius: 0.3rem;
+				position: relative;
+			}
+
+			.tb0 {
+				max-height: 4.88rem;
+				margin-top: 1%;
+			}
+		</style>
+		<script>
+			var html = document.querySelector('html');
+			changeRem();
+			window.addEventListener('resize', changeRem);
+
+			function changeRem() {
+				var width = html.getBoundingClientRect().width;
+				html.style.fontSize = width / 10 + 'px';
+			}
+		</script>
+		<style type="text/css">
+.index-panel {
+				position: relative;
+				/*    background: #a6349e; */
+				border-radius: 7px;
+				overflow: hidden;
+				width: 86%;
+				margin: auto;
+				padding: 6px 10px;
+				margin: 6px 10px;
+			}
+
+			.announce-box ul {
+				height: 30px;
+				white-space: nowrap;
+				overflow: hidden;
+			}
+
+			.announce-box li {
+				width: 100%;
+				height: 100%;
+				line-height: 30px;
+				font-size: 14px;
+				white-space: nowrap;
+				text-overflow: ellipsis;
+				overflow: hidden;
+			}
+
+			.announce-box li a {
+				color: #fff;
+				white-space: nowrap;
+				margin-left: 33px;
+			}
+
+			.index-announce:after {
+				width: 30px;
+				height: 30px;
+				content: '';
+				background: url(/static/images/index-gg.png) no-repeat center;
+				background-size: 2rem auto;
+				position: absolute;
+				left: 4px;
+				top: 8px;
+				background-size: 22px;
+			}
+
+			.zDbanner img {
+				width: 100%;
+				display: block;
+				height: auto;
+			}
+
+			.zDbanner_top {
+				margin: 0 0.38rem;
+				font-size: 40px;
+				color: #fff;
+				text-align: center;
+				font-weight: bold;
+				text-shadow: 5px 5px 5px #8d5ccb;
+			}
+
+			.zDbann {
+				position: absolute;
+				bottom: -3.54rem;
+				margin: 0 0.38rem;
+			}
+
+			.zDbann img {
+				width: 100%;
+				display: block;
+				height: auto;
+			}
+
+			.tim {
+color: #000;
+    display: inherit;
+    text-align: center;
+    line-height: 1rem;
+    width: 70%;
+    margin: auto;
+    margin-top: -0.9rem;
+    font-size: 0.3rem;
+    position: absolute;
+    left: 15%;
+    background: #fff;
+    border-radius: 1rem;
+    bottom: -5%;
+			}
+			.tim span{color: #ff0000;font-size: 0.36rem;font-weight: bold; }
+			.main h2{color: #fff;    text-align: center;    font-size: 1rem;padding-top: 16px;}
+			.a-main{ float:right; padding-right:10px; color: #fff;  }
+			.tb0 tr th , .tb0 tr td {font-size: 0.3rem !important;}
+		
+			.activity-amin h2{font-size: 0.4rem !important;    width: 100%;}
+			.prowi{display: flex;width: 90%;margin: auto;}
+			.prowi p {
+	    display: block;
+	    width: 0px;
+	    width: 50%;
+	    text-align: center;
+	    margin: 6px 0;
+	    border-radius: 1rem;
+	    padding: 11px 8px;
+	    margin: 1%;
+	    background: #ffffff;
+	    font-size: 0.35rem;
+			}
+			
+			.main {
+    height: 14rem;
+}
+
+.prowi {
+    position: absolute;
+    bottom: -18%;
+    left: 5%;
+}
+		</style>
+	
+	</head>
+	<body>
+		<div class="top">
+			<a href="/"></a>
+
+		</div>
+		
+		
+		<div id="wrap">
+			<div class="tim">
+				Vos temps de loterie restants: <span id="count">
+					0				</span>
+			</div>
+			<div class="main">
+
+				<div class="box">
+				
+					<ul class="play clearfix">
+														<li>
+								<div>
+									<img src="/uploads/20261215/596af3e184c0f0e70d02951e383dc168.png">
+										
+								</div>
+							</li>
+															<li>
+								<div>
+									<img src="/uploads/20261028/f4ad91d20908e9013634cd578beec259.png">
+										
+								</div>
+							</li>
+															<li>
+								<div>
+									<img src="/uploads/20261215/7ac5dec3fe5853bc77a17e2e4af31893.png">
+										
+								</div>
+							</li>
+															<li>
+									<div>
+										<img src="/uploads/20261215/b32886bc449c2b0082f6a6e091cc3ab1.png">
+										
+									</div>
+								</li>
+								<li id="btn"></li>
+															<li>
+								<div>
+									<img src="/uploads/20261215/74449d0a50f4603430c34d97f99c3044.png">
+										
+								</div>
+							</li>
+															<li>
+								<div>
+									<img src="/uploads/20261215/eaaa79fdba4c8598993685997c743ce0.png">
+										
+								</div>
+							</li>
+															<li>
+								<div>
+									<img src="/uploads/20261215/9a78c86f799e63e7ff4d1a780aa7fa57.png">
+										
+								</div>
+							</li>
+															<li>
+								<div>
+									<img src="/uploads/20261129/cf8a8837be9b7adbc22231b47f36f1cc.png">
+										
+								</div>
+							</li>
+													
+					</ul>
+				</div>
+					
+				<input type="hidden" name="__token__" id="token" value="c76c88ace6f5526c0610b80b5baad1b4">
+				</div>
+			
+				<div >
+				<div class="prowi" >
+					<p class="a2" href="/game/record">Record de tombola</p>
+					<p class="a1"  href="/message/article/173">Règles</p></div>
+				
+				</div>
+			
+			</div>
+
+			
+		</div>
+
+		
+		
+
+		
+		
+		
+		<div id="mask">
+			<div class="box-rule">
+				<div class="box-text">
+					<div id="text1">
+					
+					</div>
+					<a href="javascript:;" class="btn">D'accord</a>
+				</div>
+			</div>
+		</div>
+	<div id="mask2">
+		<div class="box-rule">
+			<p><span>Aucune chance</span></p>
+			<a href="javascript:;" class="btn">D'accord</a>
+		</div>
+	</div>
+		<script src="/static/nine/js/jquery-1.11.3.min.js"></script>
+
+		<script src="/static/nine/js/common.js"></script>
+		
+		<script type="text/javascript" src="/static/js/mui.min.fr.js"></script>
+		<script>
+			var count = 0;
+			var $blin = $(".light p"),
+				$blin2 = $(".light2 p"),
+				$prize = $(".play li").not("#btn"),
+				$change = $("#change"),
+				$btn = $("#btn"),
+				length = $prize.length,
+				data = {count: count},
+				bool = true,
+				mark = 0,//0-7
+				timer;//
+			$(".a1,.a2").click(function () {
+				location.href=$(this).attr('href');
+			});
+			 init();
+			function init() {
+				timer = setInterval(function () {
+
+					length++;
+					length %= 8;
+					$prize.eq(length - 1).removeClass("select");
+					$prize.eq(length).addClass("select");
+
+					
+					mark++;
+					mark %= 8;
+				}, 1000);
+			}
+			$btn.click(function () {
+				if (bool) {
+					bool = false;
+					if (data.count > 0) {
+						data.count--;
+						$change.html(data.count);
+						var token=$("#token").val();
+						clickFn(token);
+					} else {
+						$("#mask2").show();
+					}
+				}
+			});
+	
+			function clickFn(token) {
+				clearInterval(timer);
+				
+				
+				$.ajax({
+					url:"/index/game/gameDo",
+					type: 'post',
+					dataType: 'json',
+					data:{__token__:token},
+					success: function (res) {
+						 $("#token").val(res.data['token']);
+						if (res.code == 1) {
+							redata=res.data['data'];
+							
+							random = redata['id'];
+							
+							random += 32;
+							
+							random=random+8-mark;
+							
+							mark += random;
+							mark %= 8;
+							
+							for (var i = 1; i <= random; i++) {
+								setTimeout(animate(), 2 * i * i);
+							}
+							
+							setTimeout(function () {
+								
+								setTimeout(function () {
+									bool = true;
+							
+									 $mask.show();
+									
+									 $("#text1").html("<h3>Tirage chanceux obtenir</h3>"+
+								
+										  "<p Style='padding-top:35px;'>"+redata['name']+"</p>");
+									
+								}, 1000);
+							}, 2 * random * random);
+
+							
+							
+						} else{
+							mui.alert(res.msg);
+						}
+						
+						
+					}
+				})
+				
+			   
+			}
+			
+			
+			function animate() {
+				return function () {
+					$blin.toggleClass("blin");
+					$blin2.toggleClass("blin");
+				
+					length++;
+					length %= 8;
+					$prize.eq(length - 1).removeClass("select");
+					$prize.eq(length).addClass("select");
+				}
+			}
+			
+		</script>
+		
+		
+	
+</body>
+</html>

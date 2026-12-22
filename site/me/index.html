@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="en">
+
+	<head>
+		<meta charset="utf-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<title>Mon compte</title>
+		<link rel="stylesheet" href="/static/css/style.css">
+		<link rel="stylesheet" href="/static/css/mui.min.css">
+		<meta name="viewport" content="initial-scale=1, maximum-scale=1, width=device-width">
+		<style type="text/css">
+			.aui-palace-enw {
+				position: relative;
+				float: left;
+				padding: 8px;
+				width: 48%;
+				box-sizing: border-box;
+				margin: 1%;
+				border-radius: 8px;
+			}
+
+			.card-content {
+				box-shadow: none !important;
+			}
+
+			.btn-primary {
+				border: none;
+			}
+
+			.text-muted {
+				color: var(--white);
+				font-size: 12px;
+				font-weight: 400;
+				background: var(--yellow);
+				width: 40px;
+				text-align: center;
+				border-radius: 4px;
+			}
+
+			.listView .listItem .image img {
+				width: 100%;
+				height: auto;
+				border-radius: 6px;
+			    margin-right: 6px;
+				background: #ffffff;
+					 
+			}
+
+			.aui-palace {
+				position: relative;
+				overflow: hidden;
+			}
+
+			.aui-palace-grid {
+				position: relative;
+				float: left;
+				padding: 1px;
+				width: 25%;
+				box-sizing: border-box;
+				margin-bottom: 10px;
+				padding: 0px;
+
+			}
+
+			.aui-palace-grid-icon {
+				width: 50%;
+				margin: 0 auto;
+				padding-top: 10px;
+			}
+
+			.aui-palace-grid-icon img {
+				display: block;
+				width: 100%;
+				height: 100%;
+				border: none;
+			}
+
+			.aui-palace-grid-text {
+				display: block;
+				text-align: center;
+				color: #fff;
+				font-size: 14px;
+				white-space: nowrap;
+				text-overflow: ellipsis;
+				overflow: hidden;
+			}
+
+			.aui-palace-grid-text h2 {
+				font-size: 14px;
+				font-weight: normal;
+				margin-bottom: 0;
+			}
+
+			.profile-level {
+				padding: 0 20px;
+			}
+
+			.profile-level__progress {
+				height: 4px;
+				background-color: rgb(226 226 230);
+			}
+
+			.profile-level__title {
+				color: #343a40;
+			}
+
+			.holder-info {
+				color: #333;
+				text-align: center;
+			}
+
+			.listView .listItem .text {
+				width: 100%;
+				color: #ff0000;
+				font-size: 14px;
+				    margin-left: 5px;
+				text-align: left;
+	
+			}
+
+			.listView {
+				border-radius: 16px;
+				display: flow-root;
+
+
+			}
+
+			.listView .listItem .image {
+				display: block;
+			}
+
+			.btn-primary {
+				color: #fff;
+				border: none;
+				box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07), inset 0 2px 0 #fff;
+				width: 90%;
+				margin: auto;
+				display: block;
+				line-height: 40px;
+			}
+
+			.holder-info small {
+				color: #666;
+			}
+
+			.hole-re {
+				border: none;
+				border-radius: 8px;
+			}
+
+			.bae {
+				background: #393484;
+				padding: 1px 10px;
+				border-radius: 4px;
+			}
+
+
+
+			.ban p {
+				color: #333;
+				font-size: 18px;
+
+			}
+
+			.c-name {
+				color: #c7880b;
+				font-size: 18px;
+				font-weight: 700;
+			}
+
+			.listView.iconed .listItem .iconBox img {
+				width: auto !important;
+			}
+
+			.aui-palace-grid-icon {
+				margin: 0 auto;
+				padding: 10px;
+				background: #fff;
+				border-radius: 50%;
+				width: 42px;
+				height: 42px;
+				margin-bottom: 6px;
+			}
+
+			.binew {
+				display: flex;
+				justify-content: space-around;
+				margin-top: 10px;
+			}
+
+			.amen {
+				background: url(/static/img/fondo.png) top no-repeat;
+				background-size: 100% 115%;
+				border-radius: 4px;
+				padding-bottom: 10px;
+			}
+
+			.toe label {
+				font-size: 13px;
+				font-weight: 700;
+				margin-bottom: 0;
+				color: #fff;
+			}
+
+			.toe h3 {
+				font-size: 18px;
+				font-weight: 700;
+
+				color: #fff;
+			}
+
+			.toe span {
+				font-size: 14px;
+				font-weight: 700;
+				color: #fff;
+				padding-right: 6px;
+			}
+
+			.ten {
+				display: flex;
+				justify-content: space-between;
+				margin-bottom: 0;
+				    padding: 12px;
+				    background: #ffffff;
+				border-radius: 10px 10px 0 0;
+			}
+
+			.teim img {
+				    width: 30px;
+				margin-right: 0px;
+			}
+
+		
+			.ten p {
+				margin-bottom: 0;
+				    font-weight: 700;
+			}
+
+			.rige img {
+				width: 86px;
+				margin-top: 10px;
+			}
+
+			.tep img {
+				width: 25px;
+			}
+
+			.vipe {
+				background: url(/static/img/my_vip.png) no-repeat;
+				font-weight: 500;
+				background-size: 75%;
+				height: 45px;
+				padding: 12px 0px 0 82px;
+				color: #fff;
+				font-size: 18px;
+				font-style: oblique;
+				background-position: 32px;
+			}
+
+			.vipe span {
+				padding-left: 2px;
+				font-weight: 500;
+			}
+
+			.rige {
+				padding-right: 20px;
+				position: relative;
+			}
+
+			.binew .toe {
+				width: 48%;
+				padding: 10px 0;
+				border-radius: 4px;
+				box-shadow: 0 2px 10px rgb(0 0 0 / 19%);
+			}
+
+			.rige span {
+				position: absolute;
+				left: 37px;
+				top: 10px;
+			}
+
+			.viwe {
+				background: #da9810;
+				text-align: center;
+				padding: 4px 0;
+				border-radius: 20px;
+				width: 90%;
+				margin: auto;
+
+			}
+
+			.viwe a {
+				color: #fff;
+			}
+			.overfloat {
+			    position: fixed;
+			    top: 0;
+			    left: 0;
+			    z-index: 10000;
+			    width: 100%;
+			    height: 100%;
+			    background-color: rgba(1, 1, 1, .5);
+			    display: none;
+			}
+			.guize_html {
+			    width: 100%;
+			    height: auto;
+			    border-radius: 10px 10px 0 0;
+			    background-color: #fff;
+			    color: #000;
+			    text-align: center;
+			    font-size: 12px;
+			    margin: auto;
+			    position: absolute;
+			    bottom: 0;
+			}
+			.offubs {
+    margin-right: 10px;
+    width: 24px;
+    float: right;
+    height: 24px;
+    background: #e5e3e3;
+        margin-top: 12px;}
+		.aui-palace-grid-icon {
+		    margin: 0 auto;
+		    padding: 2px;
+		    background: #fff;
+		    border-radius: 50%;
+		    width: 42px;
+		    height: 42px;
+		    margin-bottom: 6px;
+		}
+		
+		.row>* {
+				flex-shrink: 0;
+				width: 100%;
+				max-width: 100%;
+				padding-right: calc(var(--bs-gutter-x) * .5);
+				padding-left: calc(var(--bs-gutter-x) * .5);
+				    margin-top: 12px;
+			}
+		
+			.col-6 {
+				flex: 0 0 auto;
+				width: 50%;
+			}
+		
+			.row {
+				--bs-gutter-x: 1.5rem;
+				--bs-gutter-y: 0;
+				display: flex;
+				flex-wrap: wrap;
+				margin-top: calc(-1 * var(--bs-gutter-y));
+				margin-right: calc(-.5 * var(--bs-gutter-x));
+				margin-left: calc(-.5 * var(--bs-gutter-x));
+			}
+		
+			.absolute {
+				position: absolute;
+				background: #ffffff26;
+				width: 100px;
+				height: 100px;
+				right: -21px;
+				top: -43px;
+				border-radius: 50%;
+				z-index: 0;
+			}
+			.vip {position: relative;    margin-left: 20px;}
+			.vip img{width: 95px; }
+			.vip  span{position: absolute;top: 0;left: 46px;}
+		</style>
+	</head>
+
+	<body>
+		
+		<div class="appHeader">
+
+			<div class="pageTitle">My</div>
+		</div>
+		<div id="appCapsule">
+			<div class="card-content shadow mb-1">
+				<div class="wibae text-center">
+					<div class="ten">
+						<div class="d-flex" style="align-items: center;">
+							<div class="teim">
+								<img src="/static/img/mylo.svg">
+							</div>
+							<div class="tep">
+								<p>965875252</p>
+															</div>
+							<div class="vip"><img src="/static/img/vip.png"><span>vip0</span></div>
+							
+							<div class="tep">
+																<span style="padding-left: 10px;color: #FF9800;">❌Risqués❌</span>
+															</div>
+						</div>
+					</div>
+		
+		
+				</div>
+			</div> 
+
+			
+
+
+			<div class="appContent">
+				<div class="wallet-overview">
+					<div class="row g-4">
+				
+						<div class="col-6">
+							<div class="wallet-card commission">
+								<div class="pulse-dot"></div>
+								<div class="wallet-icon">
+				
+								</div>
+										<div class="absolute"></div>
+								<div class="wallet-title">Balance portefeuille</div>
+								<div class="wallet-amount">
+									<span class="count-animation">
+										283586.32									</span>
+								</div>
+				
+							</div>
+						</div>
+				
+						<div class="col-6">
+							<div class="wallet-card commission">
+								<div class="pulse-dot"></div>
+								<div class="wallet-icon">
+								</div>
+									<div class="absolute"></div>
+								<div class="wallet-title">Portefeuille de recharge</div>
+								<div class="wallet-amount">
+									<span class="count-animation">0</span>
+								</div>
+						
+							</div>
+						</div>
+					</div>
+				</div>
+				
+				<div class="stats-section">
+					<h2 class="section-title">
+						<i class="las la-chart-line"></i>
+						Panneau de données					</h2>
+					<div class="row g-4">
+						<div class="col-6 col-lg-3">
+							<div class="stat-card" style="border-top: 4px solid #e99a6f;">
+								<div class="stat-content">
+									<div class="stat-title">Recharge totale</div>
+									<div class="stat-value"><span class="count-animation">211000</span></div>
+								</div>
+							</div>
+						</div>
+
+						<div class="col-6 col-lg-3">
+							<div class="stat-card" style="border-top: 4px solid #66bba8;">
+								<div class="stat-content">
+									<div class="stat-title">Retrait total</div>
+									<div class="stat-value">
+										<span class="count-animation">
+											160278										</span>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="col-6 col-lg-3">
+							<div class="stat-card" style="border-top: 4px solid #cc79e7;">
+								<div class="stat-content">
+									<div class="stat-title">Revenu total</div>
+									<div class="stat-value">
+										<span class="count-animation">
+											443864.32										</span>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="col-6 col-lg-3">
+							<div class="stat-card" style=" border-top: 4px solid #63ffa3;">
+								<div class="stat-content">
+									<div class="stat-title">Total des actifs</div>
+									<div class="stat-value"><span class="count-animation">211000</span></div>
+								</div>
+							</div>
+						</div>
+						<div class="col-6 col-lg-3">
+							<div class="stat-card" style=" border-top: 4px solid #d9c83f;">
+								<div class="stat-content">
+									<div class="stat-title">Revenu d'aujourd'hui</div>
+									<div class="stat-value"><span class="count-animation">5000.00</span></div>
+								</div>
+							</div>
+						</div><div class="col-6 col-lg-3">
+							<div class="stat-card" style=" border-top: 4px solid #fb6d16;">
+								<div class="stat-content">
+									<div class="stat-title">Revenu de l'équipe</div>
+									<div class="stat-value"><span class="count-animation">0</span></div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				
+				
+				
+				
+				
+				
+			
+		
+
+			
+				<!-- listview -->
+				<div class="listView mt-1 ter">
+
+					<a href="/product/myproduct" class="listItem">
+						<div class="image">
+							<div class="iconBox">
+								<i class="icon "><img src="/static/img/account01.png" alt="" srcset=""></i>
+							</div>
+						</div>
+						<div class="text">
+							<div>
+								<strong>Mes produits<img src="/static/img/3_3@2x.png"></strong>
+							</div>
+						</div>
+					</a>
+										<a href="/game/nine" class="listItem">
+						<div class="image">
+							<div class="iconBox">
+								<i class="icon "><img src="/static/img/account11.png" alt="" srcset=""></i>
+							</div>
+						</div>
+						<div class="text">
+							<div>
+								<strong>Tirage au sort<img src="/static/img/3_3@2x.png"></strong>
+							</div>
+						</div>
+					</a>
+										
+					<a href="/me/coupons" class="listItem">
+						<div class="image">
+							<div class="iconBox">
+								<i class="icon "><img src="/static/img/account012.png" alt="" srcset=""></i>
+							</div>
+						</div>
+						<div class="text">
+							<div>
+								<strong>Mes coupons<img src="/static/img/3_3@2x.png"></strong>
+							</div>
+						</div>
+					</a>
+					<a href="/wallet/details" class="listItem">
+						<div class="image">
+							<div class="iconBox">
+								<i class="icon "><img src="/static/img/nav-005.png" alt="" srcset=""></i>
+							</div>
+						</div>
+						<div class="text">
+							<div>
+								<strong>Détails du financement<img src="/static/img/3_3@2x.png"></strong>
+							</div>
+						</div>
+					</a>
+					<a href="/me/team" class="listItem">
+						<div class="image">
+							<div class="iconBox">
+								<i class="icon "><img src="/static/img/nav-056.png" alt="" srcset=""></i>
+							</div>
+						</div>
+						<div class="text">
+							<div>
+								<strong>Mon équipe<img src="/static/img/3_3@2x.png"></strong>
+							</div>
+						</div>
+					</a>
+					<a href="/wallet/record" class="listItem">
+						<div class="image">
+							<div class="iconBox">
+								<i class="icon "><img src="/static/img/nav-005.png" alt="" srcset=""></i>
+							</div>
+						</div>
+						<div class="text">
+							<div>
+								<strong>Enregistrement de retrait<img src="/static/img/3_3@2x.png"></strong>
+							</div>
+						</div>
+					</a>
+
+					<a href="/me/resetpassword" class="listItem">
+						<div class="image">
+							<div class="iconBox">
+								<i class="icon "><img src="/static/img/nav-007.png" alt="" srcset=""></i>
+							</div>
+						</div>
+						<div class="text">
+							<div>
+								<strong>Mot de passe de connexion<img src="/static/img/3_3@2x.png"></strong>
+							</div>
+						</div>
+					</a>
+
+
+				
+
+
+
+					<a href="/wallet/mybank" class="listItem">
+						<div class="image">
+							<div class="iconBox">
+								<i class="icon "><img src="/static/img/account06.png" alt="" srcset=""></i>
+							</div>
+						</div>
+						<div class="text">
+							<div>
+								<strong>Mon compte portefeuille<img src="/static/img/3_3@2x.png"></strong>
+							</div>
+						</div>
+					</a>
+					
+					</div>
+					<div class="listView mt-1">
+					<a href="/me/services" class="listItem">
+						<div class="image">
+							<div class="iconBox ">
+								<i class="icon">
+									<i class="icon "><img src="/static/img/account07.png" alt="" srcset=""></i>
+								</i>
+							</div>
+						</div>
+						<div class="text">
+							<div>
+								<strong>Service en ligne<img src="/static/img/3_3@2x.png"></strong>
+							</div>
+						</div>
+					</a>
+					
+					<a href="/app/download.html" class="listItem">
+						<div class="image">
+							<div class="iconBox ">
+								<i class="icon">
+									<i class="icon "><img src="/static/img/account04.png" alt="" srcset=""></i>
+								</i>
+							</div>
+						</div>
+						<div class="text">
+							<div>
+								<strong>APP Télécharger<img src="/static/img/3_3@2x.png"></strong>
+							</div>
+						</div>
+					</a>
+
+					
+					<a href="/me/logout" class="listItem">
+						<div class="image">
+							<div class="iconBox ">
+								<i class="icon">
+									<i class="icon "><img src="/static/img/Settings4.svg" alt="" srcset=""></i>
+								</i>
+
+							</div>
+						</div>
+						<div class="text">
+							<div>
+								<strong>Signe dehors</strong>
+							</div>
+						</div>
+					</a>
+					
+					
+				
+				</div>
+			</div>
+		</div>
+		<div style="clear: both;">
+			
+		</div>
+		<section class="panel-space"></section>
+		
+
+		<div class="appBottomMenu">
+				<div class="item  ">
+					<a href="/">
+						<p>
+														<img src="/static/img/Component-1.png" alt="">
+														<span>Accueil</span>
+						</p>
+					</a>
+				</div>
+				<div class="item ">
+					<a href="/product/index">
+						<p>
+														<img src="/static/img/Component-2.png" alt="">
+														<span>Investir</span>
+						</p>
+					</a>
+				</div>
+				
+				<div class="item">
+					<a href="https://chat.ldcition.cc/?token=agt_186b9hlvlumsfzjx2p&uid=577033">
+						<p>
+							
+							<img src="/static/img/Component-5.png" alt="">
+							
+							<span>Service</span>
+						</p>
+					</a>
+				</div>
+
+				<div class="item ">
+					<a href="/me/team">
+						<p>
+															<img src="/static/img/Component-3.png" alt="">
+														<span>Équipe</span>
+						</p>
+					</a>
+				</div>
+
+				<div class="item active">
+					<a href="/me/index" class="icon toggleSidebar">
+						<p>
+															<img src="/static/img/Component-4_4.png" alt="">
+													
+							<span>Moi</span>
+						</p>
+					</a>
+				</div>
+			</div>
+		
+						
+			
+					<script src="/static/js/jquery-3.4.1.min.js"></script>
+		<script src="/static/js/app.js"></script>
+		
+
+<script src="/static/js/mui.min.en.js"></script>
+<script src="/static/js/base.en.js"></script>
+
+<script src="/static/js/mui.loading.js"></script>
+		
+		
+		
+		
+	
+</body>
+
+</html>

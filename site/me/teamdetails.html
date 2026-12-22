@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+		
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<title>Détails de l'équipe</title>
+		<link rel="stylesheet" href="/static/css/style.css">
+		<meta name="viewport" content="initial-scale=1, maximum-scale=1, width=device-width">
+
+		<style type="text/css">
+		.bny .uip {
+				width: 50%;
+				padding: 13px;
+				    background: rgb(255 255 255 / 11%);
+				border-radius: 6px;
+				margin: 0 6px 12px;
+				height: 75px;
+			}
+
+			.temy {
+				padding: 8px;
+				border-radius: 12px;
+				width: 40px;
+				height: 40px;
+				margin: auto;
+			}
+
+			.c-info {
+				display: block;
+				text-align: center;
+			}
+
+			.uip h6 {
+				text-align: center;
+			}
+
+			.iconed p {
+				color: #fff;
+				font-size: 12px;
+				margin: 0;
+			}
+
+			.iconed span {
+				font-size: 20px;
+				color: #fff;
+			}
+
+			.itemList .item {
+				padding: 4px 10px;
+				box-shadow: none;
+				    border-bottom: 1px solid #f1f1f1;
+			}
+
+			.myfle {
+				margin-bottom: 12px;
+				background: #fff;
+				border-radius: 4px;
+				border-radius: 8px;
+			}
+
+			.myfle small {
+				font-size: 12px;
+				color: #666;
+			}
+
+			.myfle .title {
+				color: #333 !important;
+			}
+
+			.myfle h6 {
+				color: #4783fd;
+				    margin-bottom: 0;
+			}
+			.myfle .borig{border-right:1px solid #e9e7e7;}
+			.myfle h4 img{width: 20px;border-radius: 50%;margin-right: 10px; }
+			.small, small {
+			    font-size: 80%;
+			    font-weight: 400;
+			    color: #fff;
+			}
+			#tit {
+			    height: 48px;
+			    width: 100%;
+			    border-radius: 2px;
+			    margin: auto;
+			    border-radius: 20px;
+			    background-color: rgba(0, 0, 0, .07);
+			    padding: 5px;
+			}
+			#tit span.select {
+			    content: '';
+			    display: block;
+			       background: linear-gradient(151deg, #ffad00, #ff7500);
+			    color: #fff;
+			    border-radius: 20px;
+			    box-shadow: 0 5px 14px 0 rgba(0, 0, 0, .1);
+			    padding: 0 10px;
+				border-bottom: none;
+			}
+			#tit span {
+			    float: left;
+			    width: 33.33%;
+			    text-align: center;
+			    color: #000;
+			    padding: 0 4px;
+			    font-size: 13px;
+			    height: 38px;
+			    line-height: 38px;
+			    font-weight: 700;
+				margin: 0;
+			}
+		</style>
+	</head>
+
+	<body>
+		<div class="appHeader">
+			<div class="left">
+				<a href="javascript:;" class="icon goBack">
+					<i class="icon ion-ios-arrow-back"></i>
+				</a>
+			</div>
+			<div class="pageTitle">Détails de l'équipe</div>
+		</div>
+		
+		<div id="appCapsule">
+			<div class="appContent">
+				<div id="tit" class="mb-1">
+					<span class="select" data-id="1">B</span>
+					<span data-id="2">C</span>
+					<span data-id="3">D</span>
+				</div>
+				<div class="banyue">
+					<div id="wrap">
+						<ul class="transaction-list list-unstyled">
+							<li style="border-bottom: 1px solid #ccc;">
+								<div class="d-flex align-items-center justify-content-between">
+									<div class="d-flex align-items-center">
+										<div class="ml-10">
+											<h4 class="coin-name">Compte</h4>
+
+										</div>
+									</div>
+									<div class="d-flex align-items-center">
+										<div class="ml-10">
+											<h4 class="coin-name">Rejoindre le temps</h4>
+									
+										</div>
+									</div>
+									<div class="d-flex align-items-center">
+										<div class="ml-10">
+											<h4 class="coin-name">Référent</h4>
+
+										</div>
+									</div>
+
+									<div class="d-flex align-items-center">
+										<div class="ml-10">
+											<h4 class="coin-name" style="text-align: center;">Actifs</h4>
+
+										</div>
+									</div>
+
+								</div>
+							</li>
+							
+						</ul>
+						
+						<ul class="transaction-list list-unstyled mt-2 rq">
+						
+						
+						</ul>
+					</div>
+
+				</div>
+			</div>
+		</div>
+		<script src="/static/js/jquery-3.4.1.min.js"></script>
+		<script src="/static/js/app.js"></script>
+		<script type="text/javascript">
+			$('#tit span').click(function() {
+				var i = $(this).index();
+				$(this).addClass('select').siblings().removeClass('select');
+				$('#con li').eq(i).show().siblings().hide();
+				$('.rq').html('');
+				$('#appCapsule .dropload-down').remove();	
+				load_team($(this).attr('data-id'));
+				
+			});
+			
+			
+		</script>
+		<script src="/static/js/dropload.min.en.js"></script>
+		<script>
+		
+		load_team(1);
+		function load_team(type){
+			var paging = 1;
+			$("#wrap").dropload( {
+					scrollArea: window,
+					loadDownFn: function (me) {
+						$.ajax( {
+								type: 'GET',
+								url: "/index/account/getteam.html",
+								data:{'page':paging,'type':type},
+								dataType: 'json',
+								async:false,
+								success: function (data) {
+									var html = '';
+									
+									for (var i = 0; i < data.data.length; i++) {
+										
+										
+										html+='<li>';
+										html+='	<div class="d-flex align-items-center justify-content-between">';
+										html+='		<div class="d-flex align-items-center">';
+										html+='			<div class="ml-10">';
+										html+='				<h4 class="coin-name">'+data.data[i].username+'</h4>';
+
+										html+='			</div>';
+										html+='		</div>';
+										html+='		<div class="d-flex align-items-center">';
+										html+='			<div class="ml-10">';
+										html+='				<h4 class="coin-name">'+data.data[i].created+'</h4>';
+
+										html+='			</div>';
+										html+='		</div>';
+										html+='		<div class="d-flex align-items-center">';
+										html+='			<div class="ml-10">';
+										html+='				<h4 class="coin-name">'+data.data[i].tjcount+'</h4>';
+
+										html+='			</div>';
+										html+='		</div>';
+										html+='		<div>';
+										html+='			<h4 class="coin-name" style="text-align: center;">'+data.data[i].totalcost+'</h4>';
+
+										html+='		</div>';
+										html+='	</div>';
+										html+='</li>';
+														
+
+									}
+									
+									if (data.data.length < 10) {
+										
+										me.lock();
+									   
+										me.noData();
+									}
+									paging = paging + 1;
+									
+									setTimeout(function () {
+											
+											$("#wrap .rq").append(html);
+											
+										
+											me.resetload();
+										}
+										, 500);
+							
+
+								}
+								,
+
+								error: function (xhr, type) {
+									me.resetload();
+								}
+							}
+						);
+						
+					
+						
+					}
+					,
+					threshold: 50 
+			});
+		}
+		</script>
+
+</body></html>

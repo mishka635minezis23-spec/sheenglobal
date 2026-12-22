@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+
+	<head>
+		<meta charset="utf-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<title>Connectez-vous</title>
+		<link rel="stylesheet" href="/static/css/style.css">
+		<link rel="stylesheet" href="/static/css/mui.min.css">
+		<link rel="stylesheet" href="/static/css/mui.loading.css">
+		<meta name="viewport" content="initial-scale=1, maximum-scale=1, width=device-width">
+		<style>
+			.appHeader {
+				background: none
+			}
+
+			.long img {
+				width: 170px;
+				display: block;
+				margin: auto;
+			}
+
+			.appHeader .left .icon {}
+
+			.longbane img {
+				width: 100%;
+				position: absolute;
+				bottom: 0;
+			}
+
+			.weui_hearder {
+				position: inherit;
+			}
+
+			#appCapsule {
+
+				background: none;
+
+			}
+			.bayu span{    width: 60px;
+				height: 60px;
+				display: block;
+				margin: auto;
+				border-radius: 10px;
+				background: #fff;
+				padding: 6px;
+				margin-bottom: 10px;
+				}
+				.bayu span img{width: 100%;}
+				
+				.banyue {
+					  border-radius: 58px 0 0 0;
+						  padding: 30px;
+							  padding-top: 40px;
+				}
+				
+				body {
+			background: #fff;
+				}
+				
+				.form-control{
+					border: none;
+						border-bottom: 1px solid #ced4da;
+						background: #fff;
+							border-radius:0;
+				}
+				.form-control:focus {
+						border: none;
+					color: #333;
+					background: #fff;
+					border-bottom: 2px solid #048917;
+				}
+				.teim{padding-top:20px;}
+		</style>
+	</head>
+
+	<body class="mui-ios mui-ios-18 mui-ios-18-5">
+		<!-- App Header -->
+		<div class="appHeader">
+			<div class="left">
+				<a href="javascript:;" class="icon goBack">
+					<i class="icon ion-ios-arrow-back"></i>
+				</a>
+			</div>
+			
+		</div>
+		<div class="ban weui_heardlor ">
+		</div>
+		<div id="appCapsule" class="pb-2  mt_150">
+		
+			
+			<div class="appContent p-0">
+				<div class="sectionTitle mb-1 text-center">
+					<div class="bne">
+						<div class="bayu"><span class="text-emerald-600"><img src="/static/img/logo.png"></span></div>
+						<h3>Bienvenue de retour</h3>
+					<!-- 	<span>Login to your account to start trading</span> -->
+					</div>
+				</div>
+				
+				<div class="banyue">
+					
+					<form  class="form-group" id="sign-form" method="post">
+						<label class="text-gray-600 text-sm  block">Mobile</label>
+						<div class="form-group poho">
+							<span style="color:#999;"><img src="/static/img/Account.svg">+243</span>
+							<input type="tel" name="account" class="form-control" style="padding-left:70px;" maxlength="11" placeholder="Veuillez saisir le numéro de compte">
+						</div>
+						<label class="text-gray-600 text-sm  block">Mot de passe</label>
+						<div class="form-group poho">
+							<span><img src="/static/img/password.svg"></span>
+							<input type="password" name="password" class="form-control" placeholder="Veuillez saisir un mot de passe">
+						</div>
+						<input type="hidden" name="__token__" id="token" value="b70d35fc74987bdddf4e8b47e5ea96a3">
+						
+						<div style="margin-top:50px;">
+							<button type="button" data-form="sign-form" onclick="TokenSubmit(this);" class="btn btn-primary btn-lg btn-block">
+								Connectez-vous							</button>
+						</div>
+
+					</form>
+					
+					<div class="teim">
+						<p>Pas de compte?<a href="/auth/signup">Inscrivez-vous maintenant</a></p>
+
+					</div>
+				</div>
+			</div>
+		
+		</div>
+
+		<script src="/static/js/jquery-3.4.1.min.js"></script>
+	
+		
+
+<script src="/static/js/mui.min.en.js"></script>
+<script src="/static/js/base.en.js"></script>
+
+<script src="/static/js/mui.loading.js"></script>
+
+	</body>
+
+</html>

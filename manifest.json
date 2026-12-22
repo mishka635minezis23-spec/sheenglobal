@@ -1,0 +1,1191 @@
+[
+ {
+  "url": "https://ldcition.com/",
+  "final": "https://ldcition.com/",
+  "type": "page",
+  "status": 200,
+  "bytes": 24712,
+  "file": "index.html"
+ },
+ {
+  "url": "https://ldcition.com/auth/sign",
+  "final": "https://ldcition.com/",
+  "type": "page",
+  "status": 200,
+  "bytes": 24712,
+  "file": "index.html"
+ },
+ {
+  "url": "https://ldcition.com/me/index",
+  "final": "https://ldcition.com/me/index",
+  "type": "page",
+  "status": 200,
+  "bytes": 17440,
+  "file": "me\\index.html"
+ },
+ {
+  "url": "https://ldcition.com/me/friends",
+  "final": "https://ldcition.com/me/friends",
+  "type": "page",
+  "status": 200,
+  "bytes": 7632,
+  "file": "me\\friends.html"
+ },
+ {
+  "url": "https://ldcition.com/me/gift",
+  "final": "https://ldcition.com/me/gift",
+  "type": "page",
+  "status": 200,
+  "bytes": 2218,
+  "file": "me\\gift.html"
+ },
+ {
+  "url": "https://ldcition.com/me/team",
+  "final": "https://ldcition.com/me/team",
+  "type": "page",
+  "status": 200,
+  "bytes": 16987,
+  "file": "me\\team.html"
+ },
+ {
+  "url": "https://ldcition.com/pay/index",
+  "final": "https://ldcition.com/pay/index",
+  "type": "page",
+  "status": 200,
+  "bytes": 10205,
+  "file": "pay\\index.html"
+ },
+ {
+  "url": "https://ldcition.com/product/index",
+  "final": "https://ldcition.com/product/index",
+  "type": "page",
+  "status": 200,
+  "bytes": 20883,
+  "file": "product\\index.html"
+ },
+ {
+  "url": "https://ldcition.com/wallet/withdraw",
+  "final": "https://ldcition.com/wallet/withdraw",
+  "type": "page",
+  "status": 200,
+  "bytes": 8688,
+  "file": "wallet\\withdraw.html"
+ },
+ {
+  "url": "https://ldcition.com/message/article/170",
+  "final": "https://ldcition.com/message/article/170",
+  "type": "page",
+  "status": 200,
+  "bytes": 3578,
+  "file": "message\\article\\170.html"
+ },
+ {
+  "url": "https://ldcition.com/?lang=",
+  "final": "https://ldcition.com/?lang=",
+  "type": "page",
+  "status": 200,
+  "bytes": 24712,
+  "file": "index_415af019.html"
+ },
+ {
+  "url": "https://ldcition.com/wallet/record",
+  "final": "https://ldcition.com/wallet/record",
+  "type": "page",
+  "status": 200,
+  "bytes": 5285,
+  "file": "wallet\\record.html"
+ },
+ {
+  "url": "https://ldcition.com/wallet/mybank",
+  "final": "https://ldcition.com/wallet/mybank",
+  "type": "page",
+  "status": 200,
+  "bytes": 3345,
+  "file": "wallet\\mybank.html"
+ },
+ {
+  "url": "https://ldcition.com/app/download.html",
+  "final": "https://ldcition.com/app/download.html",
+  "type": "page",
+  "status": 200,
+  "bytes": 3981,
+  "file": "app\\download.html"
+ },
+ {
+  "url": "https://ldcition.com/product/myproduct",
+  "final": "https://ldcition.com/product/myproduct",
+  "type": "page",
+  "status": 200,
+  "bytes": 16022,
+  "file": "product\\myproduct.html"
+ },
+ {
+  "url": "https://ldcition.com/wallet/details",
+  "final": "https://ldcition.com/wallet/details",
+  "type": "page",
+  "status": 200,
+  "bytes": 6298,
+  "file": "wallet\\details.html"
+ },
+ {
+  "url": "https://ldcition.com/me/services",
+  "final": "https://ldcition.com/me/services",
+  "type": "page",
+  "status": 200,
+  "bytes": 3891,
+  "file": "me\\services.html"
+ },
+ {
+  "url": "https://ldcition.com/me/coupons",
+  "final": "https://ldcition.com/me/coupons",
+  "type": "page",
+  "status": 200,
+  "bytes": 2315,
+  "file": "me\\coupons.html"
+ },
+ {
+  "url": "https://ldcition.com/game/nine",
+  "final": "https://ldcition.com/game/nine",
+  "type": "page",
+  "status": 200,
+  "bytes": 8627,
+  "file": "game\\nine.html"
+ },
+ {
+  "url": "https://ldcition.com/me/resetpassword",
+  "final": "https://ldcition.com/me/resetpassword",
+  "type": "page",
+  "status": 200,
+  "bytes": 2576,
+  "file": "me\\resetpassword.html"
+ },
+ {
+  "url": "https://ldcition.com/me/teamdetails",
+  "final": "https://ldcition.com/me/teamdetails",
+  "type": "page",
+  "status": 200,
+  "bytes": 6751,
+  "file": "me\\teamdetails.html"
+ },
+ {
+  "url": "https://ldcition.com/index/wallet/editbank.html",
+  "final": "https://ldcition.com/index/wallet/editbank.html",
+  "type": "other",
+  "status": 500,
+  "bytes": 3074,
+  "file": "index\\wallet\\editbank.html",
+  "ctype": "text/html; charset=utf-8"
+ },
+ {
+  "url": "https://ldcition.com/app/xxx.mobileprovision",
+  "final": "https://ldcition.com/app/xxx.mobileprovision",
+  "type": "other",
+  "status": 200,
+  "bytes": 7348,
+  "file": "app\\xxx.mobileprovision.html",
+  "ctype": "application/octet-stream"
+ },
+ {
+  "url": "https://ldcition.com/me/1",
+  "final": "https://ldcition.com/me/1",
+  "type": "other",
+  "status": 500,
+  "bytes": 3074,
+  "file": "me\\1.html",
+  "ctype": "text/html; charset=utf-8"
+ },
+ {
+  "url": "https://ldcition.com/me/18082063342",
+  "final": "https://ldcition.com/me/18082063342",
+  "type": "other",
+  "status": 500,
+  "bytes": 3074,
+  "file": "me\\18082063342.html",
+  "ctype": "text/html; charset=utf-8"
+ },
+ {
+  "url": "https://ldcition.com/message/article/173",
+  "final": "https://ldcition.com/message/article/173",
+  "type": "page",
+  "status": 200,
+  "bytes": 2550,
+  "file": "message\\article\\173.html"
+ },
+ {
+  "url": "https://ldcition.com/game/record",
+  "final": "https://ldcition.com/game/record",
+  "type": "page",
+  "status": 200,
+  "bytes": 5247,
+  "file": "game\\record.html"
+ },
+ {
+  "url": "https://ldcition.com/static/img/25.png",
+  "final": "https://ldcition.com/static/img/25.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1914,
+  "file": "static\\img\\25.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/uploads/20260301/65ccb281501b193b82a84c17409f0dfb.jpg",
+  "final": "https://ldcition.com/uploads/20260301/65ccb281501b193b82a84c17409f0dfb.jpg",
+  "type": "asset",
+  "status": 200,
+  "bytes": 186798,
+  "file": "uploads\\20260301\\65ccb281501b193b82a84c17409f0dfb.jpg",
+  "ctype": "image/jpeg"
+ },
+ {
+  "url": "https://www.ldcition.com/uploads/20260226/8b740a0e9506edddeb03c06e6754ae69.png",
+  "final": "https://www.ldcition.com/uploads/20260226/8b740a0e9506edddeb03c06e6754ae69.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 2307510,
+  "file": "uploads\\20260226\\8b740a0e9506edddeb03c06e6754ae69.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/uploads/20260309/db87a02b6ac87c86abf3d8d49d527322.jpg",
+  "final": "https://ldcition.com/uploads/20260309/db87a02b6ac87c86abf3d8d49d527322.jpg",
+  "type": "asset",
+  "status": 200,
+  "bytes": 179807,
+  "file": "uploads\\20260309\\db87a02b6ac87c86abf3d8d49d527322.jpg",
+  "ctype": "image/jpeg"
+ },
+ {
+  "url": "https://ldcition.com/static/img/ref3.png",
+  "final": "https://ldcition.com/static/img/ref3.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 4491,
+  "file": "static\\img\\ref3.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/recharge.svg",
+  "final": "https://ldcition.com/static/img/recharge.svg",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1353,
+  "file": "static\\img\\recharge.svg",
+  "ctype": "image/svg+xml"
+ },
+ {
+  "url": "https://ldcition.com/static/img/Component-2.png",
+  "final": "https://ldcition.com/static/img/Component-2.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1583,
+  "file": "static\\img\\Component-2.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/fondo.png",
+  "type": "asset",
+  "status": 404,
+  "error": "http"
+ },
+ {
+  "url": "https://ldcition.com/static/img/3_3@2x.png",
+  "final": "https://ldcition.com/static/img/3_3@2x.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 313,
+  "file": "static\\img\\3_3@2x.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/re.jpg",
+  "final": "https://ldcition.com/static/img/re.jpg",
+  "type": "asset",
+  "status": 200,
+  "bytes": 39219,
+  "file": "static\\img\\re.jpg",
+  "ctype": "image/jpeg"
+ },
+ {
+  "url": "https://ldcition.com/static/img/Component-3_3.png",
+  "final": "https://ldcition.com/static/img/Component-3_3.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1927,
+  "file": "static\\img\\Component-3_3.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/js/dropload.min.en.js",
+  "final": "https://ldcition.com/static/js/dropload.min.en.js",
+  "type": "asset",
+  "status": 200,
+  "bytes": 4510,
+  "file": "static\\js\\dropload.min.en.js",
+  "ctype": "application/javascript"
+ },
+ {
+  "url": "https://www.ldcition.com/uploads/20260309/e79b34709a5d60de7794613d5cdd74ce.png",
+  "final": "https://www.ldcition.com/uploads/20260309/e79b34709a5d60de7794613d5cdd74ce.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1084062,
+  "file": "uploads\\20260309\\e79b34709a5d60de7794613d5cdd74ce.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/product/static/img/phe.png",
+  "type": "asset",
+  "status": 404,
+  "error": "http"
+ },
+ {
+  "url": "https://ldcition.com/static/css/custom-bars.css",
+  "final": "https://ldcition.com/static/css/custom-bars.css",
+  "type": "asset",
+  "status": 200,
+  "bytes": 81436,
+  "file": "static\\css\\custom-bars.css",
+  "ctype": "text/css"
+ },
+ {
+  "url": "https://ldcition.com/static/img/homecoi_4.png",
+  "final": "https://ldcition.com/static/img/homecoi_4.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 4714,
+  "file": "static\\img\\homecoi_4.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/js/clipboard.min.js",
+  "final": "https://ldcition.com/static/js/clipboard.min.js",
+  "type": "asset",
+  "status": 200,
+  "bytes": 7366,
+  "file": "static\\js\\clipboard.min.js",
+  "ctype": "application/javascript"
+ },
+ {
+  "url": "https://ldcition.com/app/img/Android.png",
+  "final": "https://ldcition.com/app/img/Android.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1439,
+  "file": "app\\img\\Android.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/nav-005.png",
+  "final": "https://ldcition.com/static/img/nav-005.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 3628,
+  "file": "static\\img\\nav-005.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/vip.png",
+  "final": "https://ldcition.com/static/img/vip.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 3454,
+  "file": "static\\img\\vip.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/js/slick.min.js",
+  "final": "https://ldcition.com/static/js/slick.min.js",
+  "type": "asset",
+  "status": 200,
+  "bytes": 53179,
+  "file": "static\\js\\slick.min.js",
+  "ctype": "application/javascript"
+ },
+ {
+  "url": "https://www.ldcition.com/uploads/20260424/18d7b0a1cb438724100316169c0d9f01.png",
+  "final": "https://www.ldcition.com/uploads/20260424/18d7b0a1cb438724100316169c0d9f01.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 844583,
+  "file": "uploads\\20260424\\18d7b0a1cb438724100316169c0d9f01.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/css/main-css.css",
+  "final": "https://ldcition.com/static/css/main-css.css",
+  "type": "asset",
+  "status": 200,
+  "bytes": 5182,
+  "file": "static\\css\\main-css.css",
+  "ctype": "text/css"
+ },
+ {
+  "url": "https://ldcition.com/static/img/Component-5.png",
+  "final": "https://ldcition.com/static/img/Component-5.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1569,
+  "file": "static\\img\\Component-5.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/ordero.svg",
+  "final": "https://ldcition.com/static/img/ordero.svg",
+  "type": "asset",
+  "status": 200,
+  "bytes": 579,
+  "file": "static\\img\\ordero.svg",
+  "ctype": "image/svg+xml"
+ },
+ {
+  "url": "https://www.ldcition.com/uploads/20260301/f8d564fb80e6df4d023549dfcfaef50d.png",
+  "final": "https://www.ldcition.com/uploads/20260301/f8d564fb80e6df4d023549dfcfaef50d.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 507128,
+  "file": "uploads\\20260301\\f8d564fb80e6df4d023549dfcfaef50d.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/uploads/20261129/cf8a8837be9b7adbc22231b47f36f1cc.png",
+  "final": "https://ldcition.com/uploads/20261129/cf8a8837be9b7adbc22231b47f36f1cc.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 14392,
+  "file": "uploads\\20261129\\cf8a8837be9b7adbc22231b47f36f1cc.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/js/superVideo.js",
+  "final": "https://ldcition.com/static/js/superVideo.js",
+  "type": "asset",
+  "status": 200,
+  "bytes": 31016,
+  "file": "static\\js\\superVideo.js",
+  "ctype": "application/javascript"
+ },
+ {
+  "url": "https://ldcition.com/static/img/re2.png",
+  "type": "asset",
+  "status": 404,
+  "error": "http"
+ },
+ {
+  "url": "https://ldcition.com/uploads/20261215/7ac5dec3fe5853bc77a17e2e4af31893.png",
+  "final": "https://ldcition.com/uploads/20261215/7ac5dec3fe5853bc77a17e2e4af31893.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 39157,
+  "file": "uploads\\20261215\\7ac5dec3fe5853bc77a17e2e4af31893.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/withdraw.svg",
+  "final": "https://ldcition.com/static/img/withdraw.svg",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1597,
+  "file": "static\\img\\withdraw.svg",
+  "ctype": "image/svg+xml"
+ },
+ {
+  "url": "https://www.ldcition.com/uploads/20260303/b2ee753e936a176c938826a9d008197b.png",
+  "final": "https://www.ldcition.com/uploads/20260303/b2ee753e936a176c938826a9d008197b.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 988859,
+  "file": "uploads\\20260303\\b2ee753e936a176c938826a9d008197b.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/logo-two.png",
+  "final": "https://ldcition.com/static/img/logo-two.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 2875,
+  "file": "static\\img\\logo-two.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/hin1.png",
+  "final": "https://ldcition.com/static/img/hin1.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1577,
+  "file": "static\\img\\hin1.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/account01.png",
+  "final": "https://ldcition.com/static/img/account01.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 3218,
+  "file": "static\\img\\account01.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/team1.svg",
+  "final": "https://ldcition.com/static/img/team1.svg",
+  "type": "asset",
+  "status": 200,
+  "bytes": 2061,
+  "file": "static\\img\\team1.svg",
+  "ctype": "image/svg+xml"
+ },
+ {
+  "url": "https://ldcition.com/static/js/base.en.js",
+  "final": "https://ldcition.com/static/js/base.en.js",
+  "type": "asset",
+  "status": 200,
+  "bytes": 3606,
+  "file": "static\\js\\base.en.js",
+  "ctype": "application/javascript"
+ },
+ {
+  "url": "https://ldcition.com/static/img/bgsb.png",
+  "final": "https://ldcition.com/static/img/bgsb.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 138496,
+  "file": "static\\img\\bgsb.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/css/slick.min.css",
+  "final": "https://ldcition.com/static/css/slick.min.css",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1817,
+  "file": "static\\css\\slick.min.css",
+  "ctype": "text/css"
+ },
+ {
+  "url": "https://ldcition.com/me/static/img/phe.png",
+  "type": "asset",
+  "status": 404,
+  "error": "http"
+ },
+ {
+  "url": "https://ldcition.com/static/img/account04.png",
+  "final": "https://ldcition.com/static/img/account04.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 4108,
+  "file": "static\\img\\account04.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/account07.png",
+  "final": "https://ldcition.com/static/img/account07.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 4201,
+  "file": "static\\img\\account07.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/app/img/main.jpg",
+  "final": "https://ldcition.com/app/img/main.jpg",
+  "type": "asset",
+  "status": 200,
+  "bytes": 334084,
+  "file": "app\\img\\main.jpg",
+  "ctype": "image/jpeg"
+ },
+ {
+  "url": "https://ldcition.com/static/img/Component-1_1.png",
+  "final": "https://ldcition.com/static/img/Component-1_1.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1695,
+  "file": "static\\img\\Component-1_1.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/Component-3.png",
+  "final": "https://ldcition.com/static/img/Component-3.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1998,
+  "file": "static\\img\\Component-3.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/ed.png",
+  "final": "https://ldcition.com/static/img/ed.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 232,
+  "file": "static\\img\\ed.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/uploads/20261028/f4ad91d20908e9013634cd578beec259.png",
+  "final": "https://ldcition.com/uploads/20261028/f4ad91d20908e9013634cd578beec259.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 33236,
+  "file": "uploads\\20261028\\f4ad91d20908e9013634cd578beec259.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/homecoi_3.png",
+  "final": "https://ldcition.com/static/img/homecoi_3.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 3180,
+  "file": "static\\img\\homecoi_3.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/account11.png",
+  "final": "https://ldcition.com/static/img/account11.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 3230,
+  "file": "static\\img\\account11.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/account012.png",
+  "final": "https://ldcition.com/static/img/account012.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 2882,
+  "file": "static\\img\\account012.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/no_data.png",
+  "final": "https://ldcition.com/static/img/no_data.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 29041,
+  "file": "static\\img\\no_data.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/uploads/20261215/eaaa79fdba4c8598993685997c743ce0.png",
+  "final": "https://ldcition.com/uploads/20261215/eaaa79fdba4c8598993685997c743ce0.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 38218,
+  "file": "uploads\\20261215\\eaaa79fdba4c8598993685997c743ce0.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/rightds.png",
+  "final": "https://ldcition.com/static/img/rightds.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1031,
+  "file": "static\\img\\rightds.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/app/img/jquery-2.2.4.min.js",
+  "final": "https://ldcition.com/app/img/jquery-2.2.4.min.js",
+  "type": "asset",
+  "status": 200,
+  "bytes": 85580,
+  "file": "app\\img\\jquery-2.2.4.min.js",
+  "ctype": "application/javascript"
+ },
+ {
+  "url": "https://ldcition.com/static/img/Component-4_4.png",
+  "final": "https://ldcition.com/static/img/Component-4_4.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1553,
+  "file": "static\\img\\Component-4_4.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/mylo.svg",
+  "final": "https://ldcition.com/static/img/mylo.svg",
+  "type": "asset",
+  "status": 200,
+  "bytes": 7031,
+  "file": "static\\img\\mylo.svg",
+  "ctype": "image/svg+xml"
+ },
+ {
+  "url": "https://ldcition.com/static/js/jquery.liMarquee.js",
+  "final": "https://ldcition.com/static/js/jquery.liMarquee.js",
+  "type": "asset",
+  "status": 200,
+  "bytes": 36162,
+  "file": "static\\js\\jquery.liMarquee.js",
+  "ctype": "application/javascript"
+ },
+ {
+  "url": "https://ldcition.com/static/css/mui.loading.css",
+  "final": "https://ldcition.com/static/css/mui.loading.css",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1255,
+  "file": "static\\css\\mui.loading.css",
+  "ctype": "text/css"
+ },
+ {
+  "url": "https://ldcition.com/static/img/Component-1.png",
+  "final": "https://ldcition.com/static/img/Component-1.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1751,
+  "file": "static\\img\\Component-1.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/app/img/logo-two.png",
+  "final": "https://ldcition.com/app/img/logo-two.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 5154,
+  "file": "app\\img\\logo-two.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/nine/js/common.js",
+  "final": "https://ldcition.com/static/nine/js/common.js",
+  "type": "asset",
+  "status": 200,
+  "bytes": 589,
+  "file": "static\\nine\\js\\common.js",
+  "ctype": "application/javascript"
+ },
+ {
+  "url": "https://ldcition.com/app/img/iOS.png",
+  "final": "https://ldcition.com/app/img/iOS.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1742,
+  "file": "app\\img\\iOS.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/ref1.png",
+  "final": "https://ldcition.com/static/img/ref1.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 3898,
+  "file": "static\\img\\ref1.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/homecoi_1.png",
+  "final": "https://ldcition.com/static/img/homecoi_1.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 2649,
+  "file": "static\\img\\homecoi_1.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/css/style.css",
+  "final": "https://ldcition.com/static/css/style.css",
+  "type": "asset",
+  "status": 200,
+  "bytes": 276017,
+  "file": "static\\css\\style.css",
+  "ctype": "text/css"
+ },
+ {
+  "url": "https://ldcition.com/static/img/ref2.png",
+  "final": "https://ldcition.com/static/img/ref2.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 4098,
+  "file": "static\\img\\ref2.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/uploads/20261215/74449d0a50f4603430c34d97f99c3044.png",
+  "final": "https://ldcition.com/uploads/20261215/74449d0a50f4603430c34d97f99c3044.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 32975,
+  "file": "uploads\\20261215\\74449d0a50f4603430c34d97f99c3044.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/account06.png",
+  "final": "https://ldcition.com/static/img/account06.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 3163,
+  "file": "static\\img\\account06.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/nine/js/jquery-1.11.3.min.js",
+  "final": "https://ldcition.com/static/nine/js/jquery-1.11.3.min.js",
+  "type": "asset",
+  "status": 200,
+  "bytes": 95957,
+  "file": "static\\nine\\js\\jquery-1.11.3.min.js",
+  "ctype": "application/javascript"
+ },
+ {
+  "url": "https://ldcition.com/static/js/svg-inject.min.js",
+  "final": "https://ldcition.com/static/js/svg-inject.min.js",
+  "type": "asset",
+  "status": 200,
+  "bytes": 4608,
+  "file": "static\\js\\svg-inject.min.js",
+  "ctype": "application/javascript"
+ },
+ {
+  "url": "https://ldcition.com/static/images/index-gg.png",
+  "type": "asset",
+  "status": 404,
+  "error": "http"
+ },
+ {
+  "url": "https://ldcition.com/static/js/mui.min.en.js",
+  "final": "https://ldcition.com/static/js/mui.min.en.js",
+  "type": "asset",
+  "status": 200,
+  "bytes": 118967,
+  "file": "static\\js\\mui.min.en.js",
+  "ctype": "application/javascript"
+ },
+ {
+  "url": "https://ldcition.com/static/js/owl.carousel.min.js",
+  "final": "https://ldcition.com/static/js/owl.carousel.min.js",
+  "type": "asset",
+  "status": 200,
+  "bytes": 44342,
+  "file": "static\\js\\owl.carousel.min.js",
+  "ctype": "application/javascript"
+ },
+ {
+  "url": "https://ldcition.com/uploads/20261215/596af3e184c0f0e70d02951e383dc168.png",
+  "final": "https://ldcition.com/uploads/20261215/596af3e184c0f0e70d02951e383dc168.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 40576,
+  "file": "uploads\\20261215\\596af3e184c0f0e70d02951e383dc168.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/bg.jpg",
+  "type": "asset",
+  "status": 404,
+  "error": "http"
+ },
+ {
+  "url": "https://ldcition.com/static/img/Component-2_2.png",
+  "final": "https://ldcition.com/static/img/Component-2_2.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1823,
+  "file": "static\\img\\Component-2_2.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/uploads/20260301/a7472d432429465cd55226c120b0c82b.jpg",
+  "final": "https://ldcition.com/uploads/20260301/a7472d432429465cd55226c120b0c82b.jpg",
+  "type": "asset",
+  "status": 200,
+  "bytes": 101362,
+  "file": "uploads\\20260301\\a7472d432429465cd55226c120b0c82b.jpg",
+  "ctype": "image/jpeg"
+ },
+ {
+  "url": "https://ldcition.com/static/img/nav-056.png",
+  "final": "https://ldcition.com/static/img/nav-056.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 5400,
+  "file": "static\\img\\nav-056.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/bg.png",
+  "final": "https://ldcition.com/static/img/bg.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 36561,
+  "file": "static\\img\\bg.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/js/mui.min.fr.js",
+  "type": "asset",
+  "status": 404,
+  "error": "http"
+ },
+ {
+  "url": "https://ldcition.com/uploads/20261215/b32886bc449c2b0082f6a6e091cc3ab1.png",
+  "final": "https://ldcition.com/uploads/20261215/b32886bc449c2b0082f6a6e091cc3ab1.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 19080,
+  "file": "uploads\\20261215\\b32886bc449c2b0082f6a6e091cc3ab1.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/Component-4.png",
+  "final": "https://ldcition.com/static/img/Component-4.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1567,
+  "file": "static\\img\\Component-4.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/js/jquery-3.4.1.min.js",
+  "final": "https://ldcition.com/static/js/jquery-3.4.1.min.js",
+  "type": "asset",
+  "status": 200,
+  "bytes": 88145,
+  "file": "static\\js\\jquery-3.4.1.min.js",
+  "ctype": "application/javascript"
+ },
+ {
+  "url": "https://ldcition.com/static/css/mui.min.css",
+  "final": "https://ldcition.com/static/css/mui.min.css",
+  "type": "asset",
+  "status": 200,
+  "bytes": 81485,
+  "file": "static\\css\\mui.min.css",
+  "ctype": "text/css"
+ },
+ {
+  "url": "https://ldcition.com/static/img/Settings4.svg",
+  "final": "https://ldcition.com/static/img/Settings4.svg",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1022,
+  "file": "static\\img\\Settings4.svg",
+  "ctype": "image/svg+xml"
+ },
+ {
+  "url": "https://ldcition.com/static/js/app.js",
+  "final": "https://ldcition.com/static/js/app.js",
+  "type": "asset",
+  "status": 200,
+  "bytes": 386,
+  "file": "static\\js\\app.js",
+  "ctype": "application/javascript"
+ },
+ {
+  "url": "https://ldcition.com/static/img/nav-007.png",
+  "final": "https://ldcition.com/static/img/nav-007.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 3891,
+  "file": "static\\img\\nav-007.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/nine/css/index.css?2",
+  "final": "https://ldcition.com/static/nine/css/index.css?2",
+  "type": "asset",
+  "status": 200,
+  "bytes": 11973,
+  "file": "static\\nine\\css\\index.css",
+  "ctype": "text/css"
+ },
+ {
+  "url": "https://ldcition.com/app/img/leftyu.png",
+  "final": "https://ldcition.com/app/img/leftyu.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1130,
+  "file": "app\\img\\leftyu.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/me/static/img/bgsb.png",
+  "type": "asset",
+  "status": 404,
+  "error": "http"
+ },
+ {
+  "url": "https://ldcition.com/uploads/20261215/9a78c86f799e63e7ff4d1a780aa7fa57.png",
+  "final": "https://ldcition.com/uploads/20261215/9a78c86f799e63e7ff4d1a780aa7fa57.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 29738,
+  "file": "uploads\\20261215\\9a78c86f799e63e7ff4d1a780aa7fa57.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/js/mui.loading.js",
+  "final": "https://ldcition.com/static/js/mui.loading.js",
+  "type": "asset",
+  "status": 200,
+  "bytes": 2246,
+  "file": "static\\js\\mui.loading.js",
+  "ctype": "application/javascript"
+ },
+ {
+  "url": "https://ldcition.com/static/img/enw.png",
+  "type": "asset",
+  "status": 404,
+  "error": "http"
+ },
+ {
+  "url": "https://ldcition.com/static/img/my_vip.png",
+  "final": "https://ldcition.com/static/img/my_vip.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 9262,
+  "file": "static\\img\\my_vip.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/nine/image/bg.jpg",
+  "type": "asset",
+  "status": 404,
+  "error": "http"
+ },
+ {
+  "url": "https://ldcition.com/static/nine/image/close.png",
+  "type": "asset",
+  "status": 404,
+  "error": "http"
+ },
+ {
+  "url": "https://ldcition.com/static/img/index-gg.png",
+  "final": "https://ldcition.com/static/img/index-gg.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1344,
+  "file": "static\\img\\index-gg.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/nine/images/choujiang.png",
+  "final": "https://ldcition.com/static/nine/images/choujiang.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 87811,
+  "file": "static\\nine\\images\\choujiang.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/notice_bg.png",
+  "final": "https://ldcition.com/static/img/notice_bg.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 74929,
+  "file": "static\\img\\notice_bg.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/user_bg.png",
+  "type": "asset",
+  "status": 404,
+  "error": "http"
+ },
+ {
+  "url": "https://ldcition.com/static/nine/images/rule.png",
+  "type": "asset",
+  "status": 404,
+  "error": "http"
+ },
+ {
+  "url": "https://ldcition.com/static/nine/images/close.png",
+  "final": "https://ldcition.com/static/nine/images/close.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 2131,
+  "file": "static\\nine\\images\\close.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/nine/images/bg-img.jpg",
+  "final": "https://ldcition.com/static/nine/images/bg-img.jpg",
+  "type": "asset",
+  "status": 200,
+  "bytes": 28767,
+  "file": "static\\nine\\images\\bg-img.jpg",
+  "ctype": "image/jpeg"
+ },
+ {
+  "url": "https://ldcition.com/static/nine/images/start.png",
+  "final": "https://ldcition.com/static/nine/images/start.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 33133,
+  "file": "static\\nine\\images\\start.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/nine/images/norma.png",
+  "final": "https://ldcition.com/static/nine/images/norma.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 2392,
+  "file": "static\\nine\\images\\norma.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/nine/images/dark.png",
+  "final": "https://ldcition.com/static/nine/images/dark.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1367,
+  "file": "static\\nine\\images\\dark.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/img/leftbark.svg",
+  "final": "https://ldcition.com/static/img/leftbark.svg",
+  "type": "asset",
+  "status": 200,
+  "bytes": 775,
+  "file": "static\\img\\leftbark.svg",
+  "ctype": "image/svg+xml"
+ },
+ {
+  "url": "https://ldcition.com/static/css/owl.video.play.png",
+  "type": "asset",
+  "status": 404,
+  "error": "http"
+ },
+ {
+  "url": "https://ldcition.com/static/fonts/mui.ttf",
+  "type": "asset",
+  "status": 404,
+  "error": "http"
+ },
+ {
+  "url": "https://ldcition.com/static/nine/images/arrow-left.png",
+  "final": "https://ldcition.com/static/nine/images/arrow-left.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1182,
+  "file": "static\\nine\\images\\arrow-left.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/nine/images/my.png",
+  "type": "asset",
+  "status": 404,
+  "error": "http"
+ },
+ {
+  "url": "https://ldcition.com/static/nine/images/light.png",
+  "final": "https://ldcition.com/static/nine/images/light.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 1372,
+  "file": "static\\nine\\images\\light.png",
+  "ctype": "image/png"
+ },
+ {
+  "url": "https://ldcition.com/static/nine/images/select.png",
+  "final": "https://ldcition.com/static/nine/images/select.png",
+  "type": "asset",
+  "status": 200,
+  "bytes": 15428,
+  "file": "static\\nine\\images\\select.png",
+  "ctype": "image/png"
+ }
+]

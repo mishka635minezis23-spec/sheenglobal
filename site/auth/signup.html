@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+
+	<head>
+		<meta charset="utf-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<title>Inscrivez-vous</title>
+		<link rel="stylesheet" href="/static/css/style.css">
+		<link rel="stylesheet" href="/static/css/mui.min.css">
+		<link rel="stylesheet" href="/static/css/mui.loading.css">
+		<meta name="viewport" content="initial-scale=1, maximum-scale=1, width=device-width">
+		<style type="text/css">
+			.appHeader {
+				background: none;
+			}
+
+			.sectionTitle .title h1 {
+				font-size: 30px;
+			}
+
+			#appCapsule {
+
+				background: none;
+
+			}
+			.bayu span{    width: 60px;
+			height: 60px;
+			display: block;
+			margin: auto;
+			border-radius: 10px;
+			background: #fff;
+			padding: 6px;
+			margin-bottom: 10px;
+			}
+			.bayu span img{width: 100%;}
+			.banyue {
+				      border-radius: 58px 0 0 0;
+					      padding: 30px;
+						      padding-top: 40px;
+				}
+				
+				body {
+			background: #fff;
+				}
+				.form-control{
+					border: none;
+					    border-bottom: 1px solid #ced4da;
+					    background: #fff;
+						    border-radius:0;
+				}
+				.form-control:focus {
+						border: none;
+				    color: #333;
+				    background: #fff;
+				    border-bottom: 2px solid #048917;
+				}
+		</style>
+
+	</head>
+
+	<body class="mui-ios mui-ios-18 mui-ios-18-5">
+
+		<div class="appHeader">
+			<div class="left">
+				<a href="javascript:history.go(-1);" class="icon goBack">
+					<i class="icon ion-ios-arrow-back"></i>
+				</a>
+			</div>
+				<div class="pageTitle text-white">S'inscrire</div>
+
+		</div>
+		<div class="ban weui_heardlor ">
+		</div>
+		<div id="appCapsule" class="pb-2  mt_150">
+			<div class="appContent px-0 mt-3">
+				<div class="banyue">
+
+
+			
+
+					<form  class="form-group" method="post" id="signup-form">
+
+					
+						<label class="text-gray-600 text-sm  block">Mobile</label>
+						<div class="form-group poho">
+							<span style="color:#999;"><img src="/static/img/Account.svg">+243</span>
+
+							<input type="number" name="mobile" style="padding-left:70px;" class="form-control"
+								placeholder="Veuillez entrer un compte mobile">
+						</div>
+						<label class="text-gray-600 text-sm  block">Mot de passe</label>
+						<div class="form-group poho">
+							<span><img src="/static/img/password.svg"></span>
+							<input type="password" name="password" class="form-control"
+								placeholder="S'il vous plaît mot de passe d'entrée">
+						</div>
+						<label class="text-gray-600 text-sm  block">Confirmer le mot de passe</label>
+						<div class="form-group poho">
+							<span><img src="/static/img/password.svg"></span>
+							<input type="password" name="cpassword" class="form-control"
+								placeholder="Veuillez entrer à nouveau le mot de passe">
+						</div>
+						<label class="text-gray-600 text-sm  block">Code d'invitation</label>
+						<div class="form-group poho mb-0">
+							<span><img src="/static/img/invitation.svg"></span>
+							<input type="text" name="invitecode" value=""  readonly class="form-control"
+								placeholder="Veuillez entrer le code d'invitation">
+						</div>
+						
+					
+						
+						<label class="text-gray-600 text-sm  block">Code de vérification</label>
+						<div class="form-group poho">
+							<span><img src="/static/img/Account.svg"></span>
+						
+						
+							<input type="text"   name="code" class="form-control uwp" placeholder="Code de vérification" style="width: 60%; float: left;">
+							<div class="captcha" style="float: right; width: 40%;">
+							
+								<img src="/index.php?s=/captcha" onclick="this.src = '/index.php?s=/captcha&r=' + Math.random();"/>
+								
+							</div>
+						</div>
+						
+					
+						<input type="hidden" name="__token__" id="token" value="f82c52f2c42a610c6ae66aa67f74d28f">
+						
+						<div style="margin-top:50px;">
+							<button type="button"  data-form="signup-form" onclick="TokenSubmit(this);" class="btn btn-primary btn-lg btn-block">
+								Inscrivez-vous							</button>
+						</div>
+					
+					</form>
+					<div class="teim mt-3 d-flex">
+						<p>Vous avez déjà un compte?</p>
+						<a href="/auth/sign">Login</a>
+					</div>
+				</div>
+					
+			</div>
+
+		</div>
+
+		
+
+		<script src="/static/js/jquery-3.4.1.min.js"></script>
+		
+		
+
+<script src="/static/js/mui.min.en.js"></script>
+<script src="/static/js/base.en.js"></script>
+
+<script src="/static/js/mui.loading.js"></script>
+
+	</body>
+
+</html>

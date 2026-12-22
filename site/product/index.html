@@ -1,0 +1,959 @@
+<!doctype html>
+<html lang="en">
+
+	<head>
+		<meta charset="utf-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<title>Produits</title>
+		<link rel="stylesheet" href="/static/css/style.css">
+		<link rel="stylesheet" href="/static/css/custom-bars.css">
+		<meta name="viewport" content="initial-scale=1, maximum-scale=1, width=device-width">
+		<style type="text/css">
+			ul,
+			li {
+				list-style-type: none;
+				padding: 0;
+			}
+
+			#tit {
+				height: auto;
+				width: 100%;
+				background: none;
+				border-radius: 10px;
+				white-space: nowrap;
+				display: flex;
+				overflow: auto;
+			}
+
+			.listView a.listItem {
+				background-image: none;
+				display: flex;
+				justify-content: space-between;
+
+				background: linear-gradient(-90deg, #90cced, #0083cb);
+			}
+
+			.ban {
+
+				background-size: 100% !important;
+				height: auto;
+				padding: 20px;
+			}
+
+			.myfle {
+				margin-bottom: 10px;
+			}
+
+			.abouyu span {
+				background: #4983fb;
+				padding: 4px 6px;
+				color: #fff;
+				border-radius: 10px 0 0 10px;
+			}
+
+			.itemList .item {
+				background: none;
+				position: relative;
+			}
+
+			.abouyu {
+				float: right;
+				position: absolute;
+				right: 0;
+				top: 20px;
+			}
+
+			.pcuey {
+				background: #4983fb;
+				font-size: 12px;
+				border-radius: 4px;
+				color: #fff !important;
+				margin-top: 0px;
+				width: 100px;
+				display: block;
+			}
+
+			.itemList .item {
+				box-shadow: none;
+				border-radius: 0;
+			}
+
+
+			.pcyu {
+				display: grid;
+			}
+
+
+
+			.text strong {
+				color: #878787 !important;
+				font-weight: 600 !important;
+				display: flex;
+				overflow: hidden;
+				height: 20px;
+				font-size: 13px;
+				justify-content: space-between;
+			}
+
+			/* 			.text {
+				margin: 0px 10px 10px;
+				border-top: 1px solid #e9e9e9;
+				padding-top: 10px;
+			} */
+
+			.text span {
+				color: #000000;
+				font-weight: 700;
+				padding-left: 6px;
+
+			}
+
+			.proh img {
+				width: 55px !important;
+				height: 100% !important;
+			}
+
+			.text span.redd {
+				color: #f00 !important;
+				font-size: 16px;
+			}
+
+			.spe {
+				color: #999 !important;
+				text-decoration: line-through;
+				padding-left: 6px;
+				font-size: 12px;
+			}
+
+			.time-item img {
+				width: 16px;
+			}
+
+			.dropload-down {
+				width: 100%;
+				padding-top: 50px;
+				margin: 0 auto;
+				line-height: 1.6em;
+				font-size: 14px;
+				text-align: center;
+				color: #968b8b;
+
+
+			}
+
+			.sael p {
+				margin-bottom: 0;
+				text-align: center;
+				font-size: 12px;
+				color: #000;
+				font-weight: 700;
+			}
+
+			.sael span {
+				text-align: center;
+				font-size: 12px;
+				color: #f00;
+				font-weight: 600;
+				padding: 5px;
+			}
+
+			#tit span {
+				border-radius: 5px !important;
+				width: 50%;
+				font-size: 16px;
+
+			}
+
+			.productsall ul li {
+				background: #fff;
+				margin: auto;
+				margin-bottom: 14px;
+				border-radius: 6px;
+				float: left;
+				box-shadow: rgba(0, 0, 0, .05) 0 20px 25px -5px, rgba(0, 0, 0, .02) 0 10px 10px -5px;
+				padding: 10px;
+				position: relative;
+				width: 100%;
+				padding-bottom: 10px;
+			}
+
+
+			.productsall ul li div.proh {
+				/* 		display: inline-block; */
+			}
+
+			.tooltip {
+				opacity: 1;
+				font-weight: unset;
+			}
+
+			.time-item {
+				text-align: center;
+				color: #fff;
+			}
+
+			.fleun {
+				padding: 5px 0 0 0;
+			}
+
+			.bar .bar-face {
+				border-radius: 0.1rem;
+			}
+
+			.bar {
+				font-size: 1em;
+				position: relative;
+				display: inline-block;
+				width: 96%;
+				transition: all 0.5s ease-in-out;
+				transform-style: preserve-3d;
+				margin-right: 0px;
+				/* 	margin-bottom: 10px; */
+				margin-left: 4px;
+			}
+
+			.tooltip.white {
+				color: #fff;
+
+			}
+
+			.bar .bar-face.percentage:before {
+				border-radius: 0.2rem;
+			}
+
+			.sael {
+				display: flex;
+				justify-content: space-between;
+				background: rgb(0 131 203);
+				padding: 0 4px;
+				height: 25px;
+				border-radius: 10px;
+			}
+
+			.proh {
+				display: flex;
+				justify-content: space-between;
+
+				border-radius: 8px 8px 0 0;
+			}
+
+			.sael p,
+			.sael span {
+				margin-bottom: 0;
+				text-align: center;
+				font-size: 12px;
+				font-weight: 700;
+				padding-left: 4px;
+				margin-right: 4px;
+				color: rgb(255 221 117);
+			}
+
+			.time-ityu {
+				padding-left: 10px;
+				color: #ff0100;
+			}
+
+			.time-ityu strong {
+				background: #9fdb5d;
+				font-size: 12px;
+				border-radius: 4px;
+				padding: 1px 2px;
+				color: #000;
+			}
+
+			.text {
+				margin: 0px 5px 10px;
+
+				padding-top: 4px;
+				text-align: right;
+			}
+
+			.time-item strong {
+
+				border-radius: 2px;
+				padding: 0 2px;
+				font-size: 12px;
+				color: #fff;
+			}
+
+			.productsall ul li a.det {
+				background: #ab0105;
+				display: block;
+				text-align: center;
+				margin-bottom: 0px;
+				margin-right: 0;
+				color: #fff;
+				border-radius: 4px;
+			}
+
+			.productsall ul li a img {
+				width: 100%;
+				height: 71px;
+			}
+
+			.proh h2 {
+				color: #333;
+				font-size: 14px;
+				margin-bottom: 0;
+				font-weight: 600;
+			}
+
+			.lenw {
+				width: 300px;
+				color: #fff;
+			}
+
+			.funding-record-details {
+				background: #ffffff33;
+				padding: 10px;
+				border-radius: 10px;
+				margin-bottom: 20px;
+				border: 1px solid #ffffff61;
+			}
+
+			.funding-record-details ul {
+
+				list-style-type: none;
+				padding: 0;
+				display: flex;
+
+			}
+
+			.une {
+				background: url(static/img/phe.png) no-repeat;
+				/* 	height: 75px; */
+				background-size: 100%;
+				padding-top: 0px;
+			}
+
+			.funding-record-details ul li {
+				width: 44%;
+				display: flex;
+				justify-items: center;
+				margin: auto;
+				/* 	    background: #ffffff36;
+			    padding: 6px;
+			    border-radius: 6px; */
+			}
+
+			.funding-record-details span {
+				color: #ffffff;
+				font-size: 20px;
+				font-weight: 700;
+			}
+
+			.binew {
+				display: flex;
+				    justify-content: space-between;
+				border-bottom: 1px solid #ffffff45;
+				margin-bottom: 10px;
+				align-items: center;
+
+			}
+
+			.toe h3 {
+				color: #ffffff;
+				font-weight: 700;
+			}
+
+			.binew a {
+				background: #fff;
+				padding: 0px 10px;
+				font-size: 14px;
+				border-radius: 25px;
+				height: 36px;
+				line-height: 36px;
+				    color: #4CAF50;
+
+
+			}
+
+			.toe h3 span {
+				font-size: 16px;
+				color: #ffffff;
+			}
+
+			.bale a {
+				background: rgb(159, 189, 89);
+				color: #fff !important;
+				padding: 4px 12px;
+				border-radius: 20px;
+				font-size: 14px;
+				font-weight: 600;
+			}
+
+			.une label {
+				font-size: 13px;
+				margin-bottom: 0;
+				padding-right: 6px;
+			}
+
+			.submenulist {
+				width: 100%;
+				z-index: 2;
+				background: #ffffff;
+				box-shadow: 0 2px 10px rgba(0, 0, 0, 0.16);
+				border-radius: 4px;
+				margin-bottom: 8px;
+			}
+
+			.submenulist ul {
+				padding: 10px 4px;
+				margin-bottom: 0;
+				display: flex;
+				overflow: overlay;
+				white-space: nowrap;
+
+			}
+
+			.submenulist li {
+				position: relative;
+				height: 30px;
+				line-height: 30px;
+				vertical-align: middle;
+				padding: 0 10px;
+				background: #e7e7e7;
+				margin: 0 6px;
+				border-radius: 4px;
+			}
+
+			.submenulist li h3 a {
+				position: relative;
+				display: block;
+				height: 34px;
+				color: #333;
+				font-size: 14px;
+				font-weight: 400;
+				/*   border-top: 1px solid #D7ECFF;
+			    border-bottom: 1px solid #fff;
+			    background: #F1F9FF; */
+				z-index: 1;
+				overflow: hidden;
+				line-height: 34px;
+			}
+
+			.bladi {
+				background: linear-gradient(-90deg, #90cced, #0083cb);
+				margin-bottom: 10px;
+				border-radius: 8px;
+			}
+
+			.unrc {
+				transition-duration: 350ms;
+				transition-timing-function: ease-out;
+				position: fixed;
+				inset: 0px;
+				z-index: 1;
+				background-color: rgb(0 0 0 / 15%);
+				display: none;
+			}
+
+			.submenulist li {
+				font-size: 14px;
+				margin-bottom: 0;
+				display: inline-block;
+			}
+
+			.submenulist li.select {
+				background: url(/static/img/ed.png) no-repeat;
+				background-position: right;
+				background-size: 20px;
+				color: #fff;
+				border-bottom: 2px solid #da9810;
+				background: linear-gradient(151deg, #ffad00, #ff7500);
+				border-radius: 4px;
+			}
+
+			label {
+				font-size: 14px;
+				font-weight: 100;
+				margin-bottom: 0;
+				color: #fff;
+			}
+
+			.productsall li {
+				position: relative;
+				background: #fff;
+				margin-bottom: 10px;
+				border-radius: 10px;
+				padding: 10px;
+				box-shadow: 0 .125rem .25rem rgba(0, 0, 0, .075) !important;
+				display: flow-root;
+				width: 48%;
+				float: left;
+				margin: 5px 1%;
+			}
+
+			.sold {
+				position: absolute;
+				top: 20%;
+				right: 21%;
+			}
+
+			.sold img {
+				width: 80px;
+			}
+
+			.sold p {
+				position: absolute;
+				top: 29px;
+				font-size: 14px;
+				color: #fff;
+				left: 8px;
+				margin: 0;
+			}
+
+			.sinr {
+				background: red;
+				padding: 2px 6px;
+				border-radius: 4px;
+				color: #fff;
+				margin-left: 6px;
+			}
+
+			.sinr p {
+				margin: 0;
+				font-size: 14px;
+				color: #fff;
+			}
+
+			.pctop {
+				position: relative;
+				width: 80%;
+				margin: auto;
+				margin-top: 14px;
+			}
+
+			.pctop .nyu {
+				position: absolute;
+				top: 0;
+				width: 30px;
+				display: block;
+			}
+
+			.one {
+				position: absolute;
+				top: 5px;
+				right: 5px;
+				background: #ff8f00;
+				color: #fff;
+				padding: 0px 10px;
+				border-radius: 15px;
+				font-size: 12px;
+				z-index: 99;
+			}
+
+			#appCapsule {
+				background: none;
+			}
+
+			.listView {
+				position: relative;
+			}
+
+			.all-catagorys {
+				display: grid;
+				grid-template-columns: 100%;
+				gap: 20px;
+				padding-top: 6px;
+			}
+
+			.all-catagorys .mix {
+				width: 100%;
+			}
+
+			.feature-itemsv1 {
+				gap: 18px;
+				padding: 20px 15px 25px 0;
+			}
+
+			.feature-itemsv1 {
+				display: flex;
+				align-items: center;
+				gap: 20px;
+				padding: 5px 0px 5px 0;
+				background: var(--white-clr);
+				position: relative;
+				z-index: 1;
+			}
+
+			.feature-itemsv1 a {
+				display: contents;
+			}
+
+			.feature-itemsv1::before {
+				position: absolute;
+				right: 0;
+				top: 0;
+				width: 80%;
+				height: 100%;
+				content: "";
+				border: 1px solid #2fdfa9;
+				z-index: -1;
+				border-radius: 10px;
+			}
+
+			.feature-itemsv1 .f-thumb {
+				width: 32%;
+			}
+
+			.feature-itemsv1 .content .title {
+				font-size: 16px;
+				font-weight: 600;
+				line-height: 30px;
+				color: #333;
+				font-family: "Noto Serif", sans-serif;
+				margin-bottom: 5px;
+				display: block;
+			}
+
+			.feature-itemsv1 .content p {
+				font-size: 14px;
+				font-weight: 400;
+				line-height: 160%;
+				color: #666;
+				display: flex;
+				justify-content: space-between;
+				margin-bottom: 0;
+			}
+
+			.feature-itemsv1 .content p span {
+				color: #000;
+			}
+
+			.feature-itemsv1 .content h5 {
+				color: #2ab939;
+				font-size: 20px;
+				font-family: "Noto Serif", sans-serif;
+				margin-bottom: 5px;
+			}
+
+			.feature-itemsv1 .content .add-tocart {
+				border-radius: 100px;
+				border: 1px solid var(--p200-clr);
+				font-size: 15px;
+				font-weight: 400;
+				line-height: 24px;
+				letter-spacing: 3px;
+				padding: 10px 18px;
+				font-family: "Montserrat", sans-serif;
+				color: var(--p900-clr);
+				display: inline-block;
+				transition: all 0.4s;
+			}
+
+			.content {
+				width: 60%;
+				margin-right: 4%;
+			}
+
+			.appContent {
+				background: #FFFFFF;
+				padding-top: 17px;
+			}
+			
+			.ter a {
+				background: #fff;
+				padding: 10px;
+				border-radius: 10px;
+			}
+
+			.time strong {
+				color: red;
+				font-size: 16px;
+			}
+			
+			.nhe{    position: absolute;
+				right: 12px;color: #008702;}
+		</style>
+	</head>
+
+	<body>
+		<div class="appHeader">
+			<div class="left">
+				<a href="javascript:;" class="icon goBack">
+					<i class="icon ion-ios-arrow-back"></i>
+				</a>
+			</div>
+			<div class="pageTitle">Produits</div>
+		</div>
+		<div id="appCapsule" class="pb-2">
+
+			<div class="ban weui_heardlor ">
+				<div class="funding-record-details">
+					<div class="binew">
+						<div class="toe">
+							
+							<h3>211000<span> CDF</span></h3>
+							<label>Montant total de l'investissement</label>
+						</div>
+						
+					</div>
+					<div class="une">
+						<ul>
+							<li>
+								
+								<label>Retour total</label>
+								<span>376120</span>
+							</li>
+							<li>
+								
+								<label>Gains aujourd'hui</label>
+								<span>5000</span>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+				
+			<div class="appContent">	
+			
+				<div class="listView" style="position: relative;">
+
+					<div class="submenulist">
+						<ul>
+							
+														<li data-id="175" class="select" >✅Canal retrait</li>
+														<li data-id="174"  >✅Examiner✅</li>
+														<li data-id="173"  >🎈P</li>
+														<li data-id="160"  >O2</li>
+														<li data-id="166"  >A</li>
+														<li data-id="156"  >O</li>
+														<li data-id="141"  >P</li>
+														<li data-id="137"  >M1</li>
+														
+						</ul>
+					</div>
+
+				</div>
+				
+				
+	
+			
+	
+			
+			
+				<div class="all-catagorys ter">
+					
+				</div>
+			
+
+			</div>
+		</div>
+		<section class="panel-space"></section>
+		
+
+		<div class="appBottomMenu">
+				<div class="item  ">
+					<a href="/">
+						<p>
+														<img src="/static/img/Component-1.png" alt="">
+														<span>Accueil</span>
+						</p>
+					</a>
+				</div>
+				<div class="item active">
+					<a href="/product/index">
+						<p>
+														<img src="/static/img/Component-2_2.png" alt="">
+														<span>Investir</span>
+						</p>
+					</a>
+				</div>
+				
+				<div class="item">
+					<a href="https://chat.ldcition.cc/?token=agt_186b9hlvlumsfzjx2p&uid=577033">
+						<p>
+							
+							<img src="/static/img/Component-5.png" alt="">
+							
+							<span>Service</span>
+						</p>
+					</a>
+				</div>
+
+				<div class="item ">
+					<a href="/me/team">
+						<p>
+															<img src="/static/img/Component-3.png" alt="">
+														<span>Équipe</span>
+						</p>
+					</a>
+				</div>
+
+				<div class="item ">
+					<a href="/me/index" class="icon toggleSidebar">
+						<p>
+															<img src="/static/img/Component-4.png" alt="">
+													
+							<span>Moi</span>
+						</p>
+					</a>
+				</div>
+			</div>
+		
+						
+			
+					<script src="/static/js/jquery-3.4.1.min.js"></script>
+
+		<script src="/static/js/app.js"></script>
+		<script type="text/javascript">
+		
+			
+			$('.submenulist li').click(function() {
+				var i = $(this).index();
+
+				$(this).addClass('select').siblings().removeClass('select');
+
+
+				$('.appContent .ter').html('');
+				$('.appContent .dropload-down').remove();
+				load_product($(this).attr('data-id'));
+			});
+			
+			
+		
+				
+			function loadtimer(item,intDiff){
+				
+				
+				timer(intDiff,item);
+				
+			}
+			
+			function timer(intDiff,item){
+				
+				window.setInterval(function(){
+				var day=0,
+					hour=0,
+					hour1=0,
+					minute=0,
+					second=0;	
+				if(intDiff > 0){
+					day = Math.floor(intDiff / (60 * 60 * 24));
+					hour = Math.floor(intDiff / (60 * 60)) - (day * 24);
+					hour1 = Math.floor(intDiff / (60 * 60));
+					minute = Math.floor(intDiff / 60) - (day * 24 * 60) - (hour * 60);
+					second = Math.floor(intDiff) - (day * 24 * 60 * 60) - (hour * 60 * 60) - (minute * 60);
+				}
+				if (minute <= 9) minute = '0' + minute;
+				if (second <= 9) second = '0' + second;
+				$('.day_show_'+item).html(day);
+				$('.hour_show_'+item).html('<s id="h"></s>'+hour1+':');
+				$('.minute_show_'+item).html('<s></s>'+minute+':');
+				$('.second_show_'+item).html('<s></s>'+second);
+				intDiff--;
+				}, 1000);
+			} 
+			
+		</script>
+		
+		<script src="/static/js/dropload.min.en.js"></script>
+	    <script>
+
+		
+					
+		$(function () {
+			load_product(175);
+		})
+		
+    
+		function load_product(type){
+			var paging = 1;
+            $(".appContent").dropload( {
+                    scrollArea: window,
+					autoLoad:true,
+                    loadDownFn: function (me) {
+                        $.ajax( {
+                                type: 'GET',
+                                url: "/index/product/getlist.html",
+								data:{'page':paging,'type':type},
+                                dataType: 'json',
+								async:false,
+                                success: function (data) {
+                                    var html = '';
+                                    
+                                    for (var i = 0; i < data.data.length; i++) {
+									html+='			<a href="'+data.data[i].url+'" class="title">'+data.data[i].title;
+									html+='<span class="nhe">'+data.data[i].state+'</span>';
+									html+='<div class="mix category-a">';
+									html+='	<div class="feature-itemsv1">';
+									html+='		<img src="'+data.data[i].pic+'" alt="img" class="f-thumb">';
+									html+='		<div class="content">';
+									if(data.data[i].xtime>0){
+									html+='		<p class="teim">Temps épuisé<span class="time">';
+									html+='	<strong class="hour_show_'+data.data[i].id+'">0:</strong>';
+									html+='	<strong class="minute_show_'+data.data[i].id+'">0:</strong>';
+									html+='	<strong class="second_show_'+data.data[i].id+'">0</strong></span>';
+											loadtimer(data.data[i].id,data.data[i].xtime);
+									html+='		</p>';
+									
+									}
+									if(data.data[i].iszhe==1){
+									html+='<p>Prix<span><i style="text-decoration: line-through;color: #666;">'+data.data[i].money+' </i> <i style="font-size: 14px; font-weight: 600; color: red;">'+data.data[i].zhekou+' CDF</i></span></p>';
+									}else{
+									html+='			<p>Prix<span>'+data.data[i].money+' CDF</span></p>';
+									}
+									
+									html+='			<p>Revenu quotidien<span>'+data.data[i].dayincome+' CDF</span></p>';
+									
+									html+='			<p>Produit limité<span>'+data.data[i].limit+' Fois</span></p>';
+									if(data.data[i].hours==1){
+										html+='			<p>Période de revenu<span>'+data.data[i].servertime+' Fois</span></p>';
+									}else{
+										html+='			<p>Période de revenu<span>'+data.data[i].servertime+' Jours</span></p>';
+									}
+									html+='			<p>Total des revenus<span>'+data.data[i].totalincome+' CDF</span></p>';
+							
+												
+									html+='		</div>';
+									html+='	</div>';
+									html+='</div>';
+									html+='</a>';
+									
+								
+
+									
+										
+									
+                                    }
+									
+                                    if (data.data.length < 10) {
+                                        
+                                        me.lock();
+                                       
+                                        me.noData();
+                                    }
+                                    paging = paging + 1;
+                                    
+                                    setTimeout(function () {
+                                            
+                                            $(".appContent .ter").append(html);
+                                            
+										
+                                            me.resetload();
+                                        }
+                                        , 500);
+                            
+
+                                }
+                                ,
+     
+                                error: function (xhr, type) {
+                                    me.resetload();
+                                }
+                            }
+                        );
+                    }
+                    ,
+                    threshold: 50 
+                }
+            );
+        }
+
+	</script>
+
+	
+</body>
+
+</html>

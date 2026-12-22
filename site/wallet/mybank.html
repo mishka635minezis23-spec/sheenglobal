@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Compte bancaire</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+	<link rel="stylesheet" type="text/css" href="/static/css/mui.min.css">
+	<link rel="stylesheet" type="text/css" href="/static/css/mui.loading.css">
+    <meta name="viewport" content="initial-scale=1, maximum-scale=1, width=device-width">
+	<style>
+	
+	.poho{display: flex;background-color: #f9f9f9;    border: 1px solid #dcdcdc;border-radius:8px ; }
+			.poho span{padding:0 10px;height: 52px;line-height: 52px;top:0;}
+			.poho input{border: none; padding-left: 50px;}
+	</style>
+</head>
+
+<body>
+
+
+    <div class="appHeader">
+        <div class="left">
+            <a href="javascript:;" class="icon goBack">
+                <i class="icon ion-ios-arrow-back"></i>
+            </a>
+        </div>
+        <div class="pageTitle">Compte bancaire</div>
+       
+    </div>
+	
+
+    <div id="appCapsule" class="pb-2">
+
+        <div class="appContent pb-0 pt-3 mt-1">
+			<div class="banyue mt-2">
+           <form method="post" action="/index/wallet/editbank.html" id="bank-form">
+                <div class="form-group mb-2">
+					
+                    <input type="text" value="Salomon" name="username" class="form-control" placeholder="Nom du titulaire de carte">
+                </div>
+		
+				<div class="form-group">
+				    <select name="bankname" class="form-control">
+						<option value="0">Veuillez sélectionner le portefeuille</option>
+						
+							<option value="Airtel">Airtel</option>
+							<option value="Orange">Orange</option>
+							<option value="Vodacom">Vodacom</option>
+					
+					</select>
+				</div>
+				
+		
+			
+				
+				<div class="form-group mb-2">
+					
+                    <input type="text" value="0965875252" name="bankno" class="form-control" placeholder="Veuillez entrer votre compte de portefeuille">
+                </div>
+				
+			
+				<div class="form-group mb-2">
+					<div class="poho">
+							<span style="color:#333;">+243</span>
+					<input type="number" value="965875252" name="phone" readonly class="form-control" placeholder="Téléphone portable">
+						</div>
+				</div>
+				
+		
+				
+			
+
+				<div class="mt-1 mb-2" style="color:#a35a00aa;">
+				    * Nom du titulaire de la carte (5 à 30 caractères).<br>
+				
+				
+				
+				</div>
+			
+                <div>
+                    <button type="button"  data-form="bank-form" onclick="FormSubmit(this)" class="btn btn-primary btn-lg btn-block">
+                      Sauver la banque                    </button>
+                </div>
+            </form>
+
+          
+ </div>
+        </div>
+
+
+    </div>
+    <script src="/static/js/jquery-3.4.1.min.js"></script>
+	<script src="/static/js/app.js"></script>
+	
+
+<script src="/static/js/mui.min.en.js"></script>
+<script src="/static/js/base.en.js"></script>
+
+<script src="/static/js/mui.loading.js"></script>
+	
+
+
+
+</body>
+
+</html>

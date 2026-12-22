@@ -1,0 +1,18 @@
+
+///////////////////////////////////////////////////////////////////////////
+// Loader
+$(document).ready(function () {
+    setTimeout(() => {
+        $(".loading").fadeToggle(200);
+    }, 500); // hide delay when page load
+});
+///////////////////////////////////////////////////////////////////////////
+// Go Back
+$(".goBack").click(function(){
+    window.history.back();
+});
+
+
+
+	
+

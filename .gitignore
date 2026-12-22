@@ -1,0 +1,12 @@
+# Secrets / session (ne jamais versionner)
+cookies.txt
+*.headers
+
+# Logs / caches
+crawl.log
+__pycache__/
+*.pyc
+
+# Divers
+Thumbs.db
+desktop.ini

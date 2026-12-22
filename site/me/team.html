@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+
+<html lang="en">
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<title>Mon équipe</title>
+		<link rel="stylesheet" href="/static/css/style.css">
+		<link rel="stylesheet" href="/static/css/mui.min.css">
+		<meta name="viewport" content="initial-scale=1, maximum-scale=1, width=device-width">
+
+		<style type="text/css">
+			.bny .uip {
+				width: 50%;
+				padding: 13px;
+				background: rgb(255 255 255 / 11%);
+				border-radius: 6px;
+				margin: 0 6px 12px;
+				height: 75px;
+			}
+
+			.temy {
+				padding: 8px;
+				border-radius: 12px;
+				width: 40px;
+				height: 40px;
+				margin: auto;
+			}
+
+			.c-info {
+				display: block;
+				text-align: center;
+			}
+
+			.uip h6 {
+				text-align: center;
+			}
+
+			.iconed p {
+				color: #fff;
+				font-size: 12px;
+				margin: 0;
+			}
+
+			.iconed span {
+				font-size: 20px;
+				color: #fff;
+			}
+
+			.itemList .item {
+				padding: 4px 10px;
+				box-shadow: none;
+				border-bottom: 1px solid #f1f1f1;
+			}
+
+			.myfle {
+				margin-bottom: 12px;
+				background: #fff;
+				border-radius: 4px;
+				border-radius: 8px;
+			}
+
+			.myfle small {
+				font-size: 12px;
+				color: #666;
+			}
+
+			.myfle .title {
+				color: #333 !important;
+			}
+
+			.myfle h6 {
+				color: #4783fd;
+				margin-bottom: 0;
+			}
+
+			.myfle .borig {
+				border-right: 1px solid #e9e7e7;
+			}
+
+			.myfle h4 img {
+				width: 20px;
+				border-radius: 50%;
+				margin-right: 10px;
+			}
+
+			.small,
+			small {
+				font-size: 80%;
+				font-weight: 400;
+				color: #fff;
+			}
+
+			#tit {
+				height: 48px;
+				width: 100%;
+				border-radius: 2px;
+				margin: auto;
+				border-radius: 20px;
+				background-color: rgba(0, 0, 0, .07);
+				padding: 5px;
+			}
+
+			#tit span.select {
+				content: '';
+				display: block;
+				background: linear-gradient(332deg, #da9810, #f5bc47);
+				color: #fff;
+				border-radius: 20px;
+				box-shadow: 0 5px 14px 0 rgba(0, 0, 0, .1);
+				padding: 0 10px;
+				border-bottom: none;
+			}
+
+			#tit span {
+				float: left;
+				width: 33.33%;
+				text-align: center;
+				color: #000;
+				padding: 0 4px;
+				font-size: 13px;
+				height: 38px;
+				line-height: 38px;
+				font-weight: 700;
+				margin: 0;
+			}
+
+			.py-100 {
+				padding-top: 10px !important;
+			}
+
+			.containerx {
+				width: 100%;
+				margin: 0 auto;
+				border-radius: 12px;
+				box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+				overflow: hidden;
+			}
+
+			.header {
+				border-radius: 14px;
+				background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+				color: #fff;
+				padding: 20px 24px;
+				justify-content: space-between;
+				align-items: center;
+			}
+
+			.uid-info .icon {
+				width: 40px;
+				height: 40px;
+				background: #fff;
+				border-radius: 50%;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				font-size: 20px;
+				color: #f5a623;
+				box-shadow: 0 2px 8px rgba(245, 166, 35, 0.08);
+			}
+
+			.invite-link {
+				font-size: 14px;
+				color: #4CAF50;
+				background: #fff;
+				border-radius: 8px;
+				padding: 2px 8px;
+				font-weight: bold;
+				box-shadow: 0 1px 4px rgba(245, 166, 35, 0.06);
+				display: inline-block;
+			}
+
+			.investment-amount .label {
+				font-size: 17px;
+				color: #555;
+				margin-bottom: 8px;
+				font-weight: 500;
+			}
+
+			@keyframes floatLight {
+				0% {
+					transform: translateY(0) scale(1);
+				}
+
+				100% {
+					transform: translateY(20px) scale(1.08);
+				}
+			}
+
+			.investment-amount .label {
+				font-size: 15px;
+				color: #888;
+				margin-bottom: 8px;
+			}
+
+			.investment-amount .amount {
+				font-size: 40px;
+				font-weight: bold;
+				color: #f5a623;
+				margin-bottom: 20px;
+				text-shadow: 0 2px 8px rgba(245, 166, 35, 0.10);
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				gap: 8px;
+			}
+
+			.investment-amount .amount .hot-tag {
+				background: #fff3cd;
+				color: #f5a623;
+				font-size: 13px;
+				border-radius: 6px;
+				padding: 2px 8px;
+				margin-left: 4px;
+				font-weight: 600;
+				letter-spacing: 1px;
+			}
+
+			.stat-item .value {
+				font-size: 28px;
+				font-weight: bold;
+				color: #f5a623;
+				margin-bottom: 4px;
+				text-shadow: 0 2px 8px rgba(245, 166, 35, 0.10);
+			}
+
+			.stat-item .label {
+				font-size: 13px;
+				color: #aaa;
+			}
+
+			.section {
+				background: #fff;
+				border-radius: 8px;
+			}
+
+			.section-header {
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+				margin-bottom: 16px;
+				border-radius: 8px 8px 0 0;
+				height: 30px;
+				padding: 0 10px;
+			}
+
+			.section-title {
+				font-size: 14px;
+				font-weight: 600;
+				color: #fff;
+			}
+
+			.details-btn {
+				background: none;
+				border: none;
+				color: #ffffff;
+				cursor: pointer;
+				font-size: 14px;
+				display: flex;
+				align-items: center;
+				gap: 4px;
+			}
+
+			.details-btn:hover {
+				color: #d48806;
+			}
+
+			.team-grid {
+				display: grid;
+				grid-template-columns: repeat(4, 1fr);
+				gap: 12px;
+				margin-bottom: 10px;
+			}
+
+			.team-member {
+				/* background:#f8f9fa; */
+				border-radius: 12px;
+				padding: 6px 8px;
+				text-align: center;
+				color: #222;
+				transition: all 0.3s;
+				cursor: pointer;
+				position: relative;
+				overflow: hidden;
+				/* border:1px solid #ececec; */
+			}
+
+			.team-member::before {
+				content: '';
+				position: absolute;
+				top: 0;
+				left: 0;
+				right: 0;
+				bottom: 0;
+				background: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, transparent 100%);
+			}
+
+			.team-member:hover {
+				transform: translateY(-4px);
+				box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+			}
+
+			/*.team-member.level-a {background:#fffbe6;color:#f5a623;}*/
+			/*.team-member.level-b {background:#e3f2fd;color:#3498db;}*/
+			/*.team-member.level-c {background:#f0f4f8;color:#888;}*/
+			/*.team-member.level-d {background:#f8f9fa;color:#aaa;}*/
+			.member-icon {
+				width: 32px;
+				height: 32px;
+				/* background: #fff; */
+				border-radius: 50%;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				margin: 0 auto 8px;
+				font-size: 19px;
+				position: relative;
+				z-index: 1;
+				color: #000;
+				border: 1px solid #ececec;
+				background: #fdfdfd;
+			}
+
+			.member-count {
+				font-size: 20px;
+				font-weight: bold;
+				margin-bottom: 4px;
+				position: relative;
+				z-index: 1;
+				color: inherit;
+			}
+
+			.member-label {
+				font-size: 12px;
+				opacity: 0.9;
+				position: relative;
+				z-index: 1;
+				color: #888;
+			}
+
+			.commission-section {
+				/*background:linear-gradient(120deg,#e3f2fd 60%,#fffbe6 100%);*/
+				padding: 24px 20px 20px 20px;
+				border-radius: 0 0 16px 16px;
+				margin-top: 18px;
+				box-shadow: 0 2px 8px rgba(245, 166, 35, 0.04);
+			}
+
+			.commission-section .section-title {
+				color: #f5a623;
+				font-size: 17px;
+				font-weight: bold;
+				margin-bottom: 16px;
+			}
+
+			.commission-text {
+				font-size: 15px;
+				line-height: 1.7;
+				color: #333;
+				margin-bottom: 12px;
+			}
+
+			.highlight {
+				background: #fff3cd;
+				padding: 2px 6px;
+				border-radius: 4px;
+				font-weight: 600;
+				color: #f5a623;
+			}
+
+			.pulse {
+				animation: pulse 2s infinite;
+			}
+
+			.invite-btn {
+				width: 100%;
+				margin: 0;
+				margin-top: 8px;
+			}
+			}
+
+			.commission-badge {
+				background: linear-gradient(45deg, #28a745, #20c997);
+				color: white;
+				padding: 0.5rem 1rem;
+				border-radius: 50px;
+				font-weight: bold;
+				display: inline-block;
+				margin: 0.25rem;
+			}
+
+			.wallet-amount {
+				font-size: 2.5rem;
+				font-weight: 700;
+				line-height: 1.2;
+				margin-bottom: 0.5rem;
+				counter-reset: count;
+			}
+
+			@media (max-width: 768px) {
+				.wallet-amount {
+					font-size: 1.3rem;
+				}
+			}
+
+			.alert-info-custom {
+				background-color: #e3f2fd;
+				border: 1px solid #bbdefb;
+				border-radius: 8px;
+				color: #1976d2;
+			}
+
+			.copybtn {
+				    height: 52px;
+				background: #00ae79;
+				border-color: #00ae79;
+			}
+			.gradientSection {
+			background: url(static/img/bgsb.png) no-repeat;
+			background-size: 100%;
+			
+			}
+			
+			.ban {
+			    background-size: 100% !important;
+			    height: auto;
+			    padding: 20px;
+			}
+			.funding-record-details {
+			    background: #ffffff33;
+			    padding: 10px;
+			    border-radius: 10px;
+			    margin-bottom: 20px;
+			    border: 1px solid #ffffff61;
+			}
+			.binew {
+		display: flex;
+		    justify-content: space-around;
+		    border-bottom: 1px solid #ffffff45;
+		    margin-bottom: 10px;
+		    align-items: center;
+		    text-align: center;
+			}
+			.une {
+			    background: url(static/img/phe.png) no-repeat;
+			    /* height: 75px; */
+			    background-size: 100%;
+			    padding-top: 0px;
+			}
+			.funding-record-details ul {
+			    list-style-type: none;
+			    padding: 0;
+			    display: flex;
+				m
+			}
+			.funding-record-details ul li {
+			    width: 44%;
+			     text-align: center;
+			    margin: auto;
+			}
+			label {
+			    font-size: 14px;
+			    font-weight: 100;
+			    margin-bottom: 0;
+			    color: #fff;
+			}
+			.funding-record-details span {
+			    color: #ffffff;
+			        font-size: 20px;
+			        font-weight: 700;
+			        display: block;
+			}
+			.toe h3 {
+			    color: #ffffff;
+			    font-weight: 700;
+				font-size: 16px;
+			}
+			.une a {
+			  background: #fff;
+			      padding: 0px 10px;
+			      font-size: 14px;
+			      border-radius: 25px;
+			      height: 36px;
+			      line-height: 36px;
+			      color: #000000;
+			      display: block;
+			      width:96%;
+			      text-align: center;
+			      margin: auto;
+			}
+			.une label {
+			    font-size: 13px;
+			    margin-bottom: 0;
+			    padding-right: 6px;
+			}
+		</style>
+	</head>
+
+	<body>
+
+		<div class="appHeader">
+			<div class="left">
+				<a href="/me/index" class="icon goBack">
+					<i class="icon ion-ios-arrow-back"></i>
+				</a>
+			</div>
+			<div class="pageTitle text-white">Mon équipe</div>
+		</div>
+		<div id="appCapsule">
+		
+			<div class="ban weui_heardlor ">
+				<div class="funding-record-details">
+					<div class="binew">
+						<div class="toe">
+							
+							<h3>443864.32</h3>
+							<label>Retour total</label>
+						</div>
+						<div class="toe">
+							
+							<h3>5000.00</h3>
+							<label>Gains aujourd'hui</label>
+						</div>
+						
+					</div>
+					<div class="une">
+						<ul>
+							<li>
+								
+								<span>3</span>
+								<label>Invité</label>	
+
+							</li>
+							<li>
+								
+								<span>3</span>
+								<label>Équipe</label>
+
+							</li>
+						</ul>
+						<a href="/me/friends">Inviter des amis</a>
+					</div>
+					
+				</div>
+			</div>
+			
+			<div class="appContent mtbe pt-1 ter">
+				<div class="containerx">
+					<div class="section">
+						<div class="section-header"
+							style="    background: #12911d;">
+							<div class="section-title">Taille de l'équipe</div>
+							<a href="/me/teamdetails" class="details-btn">Détails➤</a>
+						</div>
+						<div class="team-grid">
+							<div class="team-member level-a floating">
+								<div class="member-icon"><img src="/static/img/team1.svg"></div>
+								<div class="member-count">3</div>
+								<div class="member-label">Personne</div>
+							</div>
+							<div class="team-member level-b floating">
+								<div class="member-icon">B</div>
+								<div class="member-count">3</div>
+								<div class="member-label">Personne</div>
+							</div>
+							<div class="team-member level-c floating">
+								<div class="member-icon">C</div>
+								<div class="member-count">0</div>
+								<div class="member-label">Personne</div>
+							</div>
+							<div class="team-member level-d floating">
+								<div class="member-icon">D</div>
+								<div class="member-count">0</div>
+								<div class="member-label">Personne</div>
+							</div>
+						</div>
+					</div>
+
+				
+
+					<!-- team buy number -->
+					<div class="section">
+						<div class="section-header" style="    background:#12911d;">
+							<div class="section-title">Nombre d'acheteurs d'équipe</div>
+						</div>
+						<div class="team-grid">
+							<div class="team-member level-a">
+							<div class="member-icon"><img src="/static/img/team1.svg"></div>
+								<div class="member-count">0</div>
+								<div class="member-label">Personne</div>
+							</div>
+							<div class="team-member level-b">
+								<div class="member-icon">B</div>
+								<div class="member-count">0</div>
+								<div class="member-label">Personne</div>
+							</div>
+							<div class="team-member level-c">
+								<div class="member-icon">C</div>
+								<div class="member-count">0</div>
+								<div class="member-label">Personne</div>
+							</div>
+							<div class="team-member level-d">
+								<div class="member-icon">D</div>
+								<div class="member-count">0</div>
+								<div class="member-label">Personne</div>
+							</div>
+						</div>
+				</div>
+					<br/>
+				<h4>Règles de la commission d'équipe</h4>
+		
+					<div class="sectionTitle rune">
+				
+						<div class="contentBox">
+							<div class="contentBox-body" deep="3">
+								Par exemple, si vous êtes A et que les membres de votre équipe sont les équipes B, C et D, les membres que vous invitez directement seront considérés comme des membres de niveau B1 et recevront des avantages.<br>
+								Les membres invités par l'équipe B seront considérés comme des membres de niveau C. Les membres invités par l'équipe C seront considérés comme des membres de niveau D.<br>
+								Vous pouvez obtenir:<br>
+								10% du revenu quotidien des produits des membres de niveau B<br>
+								3% du revenu quotidien des produits des membres de niveau C<br>
+								1% du revenu quotidien des produits des membres de niveau D<br>
+
+							</div>
+						</div>
+					</div>
+			
+				<br/>
+				<h4>Règles salariales mensuelles</h4>
+		
+					<div class="sectionTitle rune">
+				
+						<div class="contentBox">
+							<div class="contentBox-body" deep="3">
+							Si votre équipe compte 10 membres ou plus, veuillez contacter votre responsable dédié pour recevoir un salaire mensuel fixe de 30 000 à 2 millions de CDF, selon la taille de l'équipe.<br>
+							
+							
+
+							</div>
+						</div>
+					</div>
+				
+
+					</div>
+				</div>	
+			</div>
+
+
+			
+
+		<div class="appBottomMenu">
+				<div class="item  ">
+					<a href="/">
+						<p>
+														<img src="/static/img/Component-1.png" alt="">
+														<span>Accueil</span>
+						</p>
+					</a>
+				</div>
+				<div class="item ">
+					<a href="/product/index">
+						<p>
+														<img src="/static/img/Component-2.png" alt="">
+														<span>Investir</span>
+						</p>
+					</a>
+				</div>
+				
+				<div class="item">
+					<a href="https://chat.ldcition.cc/?token=agt_186b9hlvlumsfzjx2p&uid=577033">
+						<p>
+							
+							<img src="/static/img/Component-5.png" alt="">
+							
+							<span>Service</span>
+						</p>
+					</a>
+				</div>
+
+				<div class="item active">
+					<a href="/me/team">
+						<p>
+															<img src="/static/img/Component-3_3.png" alt="">
+														<span>Équipe</span>
+						</p>
+					</a>
+				</div>
+
+				<div class="item ">
+					<a href="/me/index" class="icon toggleSidebar">
+						<p>
+															<img src="/static/img/Component-4.png" alt="">
+													
+							<span>Moi</span>
+						</p>
+					</a>
+				</div>
+			</div>
+		
+						
+			
+			
+			<script src="/static/js/jquery-3.4.1.min.js"></script>
+			<script src="/static/js/app.js"></script>
+			<script src="/static/js/mui.min.en.js"></script>
+			<script src="/static/js/clipboard.min.js"></script>
+			<script>
+				window.onload=function (){
+
+				var clipboard = new Clipboard('#copyText');
+					clipboard.on('success', function(e) {
+						mui.alert("Copier avec succès");
+						e.clearSelection();
+					});
+				};
+			</script>
+	
+</body>
+</html>

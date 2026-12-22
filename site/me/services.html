@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Service en ligne				</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <meta name="viewport" content="initial-scale=1, maximum-scale=1, width=device-width">
+	<style>
+		#appCapsule {background: none;}
+		.contentBox-body{color: #000;}
+		.iconedBox .title {
+		    font-size: 18px;
+		    color: #000;
+		    font-weight: 500;
+		    margin: 0 0 10px 0;
+		}
+		.iconedBox {
+		    font-size: 14px;
+		    color: #333;
+		    margin-bottom: 20px;
+		    background: #f6f8fa;
+		    border-radius: 8px;
+		    padding: 14px;
+		    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07), inset 0 2px 0 #fff;
+		}
+		.mb-0{color:#333;}
+	</style>
+	</head>
+
+<body>
+    <div class="appHeader">
+        <div class="left">
+            <a href="/" class="icon goBack">
+                <i class="icon ion-ios-arrow-back"></i>
+            </a>
+        </div>
+        <div class="pageTitle">Service en ligne				</div>
+    </div>
+
+
+    <!-- App Capsule -->
+    <div id="appCapsule">
+
+        <div class="appContent">
+          
+<div class="row mt-2">
+               
+                <!-- item -->
+                <div class="col-12">
+					<a href="javascript:void(0);" data-href="18082063342" class="towhatsapp">
+                    <div class="iconedBox">
+                        <div class="iconWrap bg-success">
+                            <i class="icon ion-ios-chatboxes"></i>
+                        </div>
+                        <h4 class="title">
+								WhatsApp</h4>
+                    <p class="mb-0">
+								Contactez votre responsable d'équipe pour réclamer des bonus et obtenir plus de connaissances pour gagner de l'argent
+
+							</p>
+                 
+                    </div></a>
+                </div>
+				
+				<div class="col-12">
+					<a href="javascript:void(0);" data-href="1" class="totelegram">
+                    <div class="iconedBox">
+                        <div class="iconWrap bg-success">
+                            <i class="icon ion-ios-chatboxes"></i>
+                        </div>
+                        <h4 class="title">
+								Chaîne de télégramme</h4>
+                    <p class="mb-0">
+								Contactez votre responsable d'équipe pour réclamer des bonus et obtenir plus de connaissances pour gagner de l'argent
+
+							</p>
+                 
+                    </div></a>
+                </div>
+               
+            </div>
+         
+        </div>
+		
+	
+
+    </div>
+	<script src="/static/js/jquery-3.4.1.min.js"></script>
+	<script src="/static/js/app.js"></script>
+	<script>
+			$('.towhatsapp').on('click',function(){
+				var url=$(this).attr('data-href');
+				var ua = navigator.userAgent;
+				
+				if (url!='1'){
+				
+					if (ua.match(/Bingo/i) == "Bingo") {
+					
+						//document.location = "https://wa.me/"+ url;
+						//document.location = "whatsapp://chat/?code="+url;
+						document.location = "https://api.whatsapp.com/send?phone="+url;
+					}else{
+						document.location = "https://api.whatsapp.com/send?phone="+url;
+					}
+				}
+			})
+			
+			$('.totelegram').on('click',function(){
+				var ua = navigator.userAgent;
+				var url=$(this).attr('data-href');
+				if (url!='1'){
+					if (ua.match(/Bingo/i) == "Bingo") {
+						document.location = "telegram://t.me/"+url;
+					}else{
+						document.location = "https://t.me/"+url;
+					}
+				}
+			
+			})
+			
+			
+			
+			
+						
+			
+		</script>
+
+
+</body>
+
+</html>

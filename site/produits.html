@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f8fa">
+<meta name="description" content="Découvrez le catalogue de produits SheenGlobal, organisé par catégories et niveaux d'accès.">
+<title>Produits — SheenGlobal</title>
+<style>
+:root{--ink:#171a21;--muted:#777f8d;--line:#e8ebf0;--blue:#2867e8;--blue-soft:#edf3ff;--bg:#f7f8fa;--green:#16845b;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,sans-serif}
+a{color:inherit;text-decoration:none}button,input{font:inherit}.shell{max-width:1200px;margin:auto;padding:0 22px 110px}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:rgba(247,248,250,.94)}
+.brand{font-size:23px;font-weight:900;letter-spacing:-1.2px}.brand span{color:var(--blue)}
+.head-right{display:flex;align-items:center;gap:12px}.demo{font-size:10px;letter-spacing:.08em;font-weight:850;color:#8b641b;background:#fff4db;padding:8px 12px;border-radius:30px}
+.avatar{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#e9eef8;color:#315da8;font-weight:800}
+.page-intro{padding:30px 0 20px;display:flex;align-items:end;justify-content:space-between;gap:16px}.eyebrow{font-size:10px;letter-spacing:.15em;font-weight:900;color:var(--blue)}
+h1{font-size:clamp(28px,4vw,39px);letter-spacing:-1.4px;line-height:1.12;margin:7px 0}.sub{margin:0;color:var(--muted);max-width:650px}.level-pill{white-space:nowrap;border-radius:30px;padding:9px 13px;background:#eaf6ef;color:#16774f;font-size:12px;font-weight:800}
+.hero{background:#171b24;color:white;border-radius:23px;padding:24px 26px;display:flex;align-items:center;justify-content:space-between;gap:18px;margin:10px 0 20px}.hero h2{font-size:23px;letter-spacing:-.6px;margin:5px 0}.hero p{color:#c3cad6;margin:0;font-size:13px}.hero-mark{font-size:42px;opacity:.9}
+.levels{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:18px 0 28px}.level{border:1px solid var(--line);border-radius:15px;background:white;padding:13px 14px;text-align:left;cursor:pointer;transition:.18s}.level strong{display:block;font-size:13px}.level small{display:block;color:var(--muted);font-size:11px;margin-top:4px}.level.active{border:2px solid var(--blue);background:#f3f6ff;padding:12px 13px}.level:disabled{cursor:not-allowed;opacity:.65}
+.toolbar{display:flex;gap:12px;align-items:center;margin:18px 0 13px}.search{flex:1;position:relative}.search input{width:100%;border:1px solid var(--line);background:white;border-radius:13px;padding:13px 15px 13px 42px;outline:none}.search input:focus{border-color:#9bb8f7;box-shadow:0 0 0 3px #2867e817}.search svg{position:absolute;left:14px;top:14px;color:#8992a0}.count{font-size:12px;color:var(--muted);white-space:nowrap}
+.filters{display:flex;gap:8px;overflow:auto;padding:2px 0 12px;scrollbar-width:none}.filters::-webkit-scrollbar{display:none}.filter{border:1px solid var(--line);background:white;border-radius:30px;padding:8px 13px;white-space:nowrap;font-size:12px;font-weight:750;color:#687080;cursor:pointer}.filter.active{background:var(--ink);color:white;border-color:var(--ink)}
+.catalog-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:18px 0 14px}.catalog-head h2{font-size:21px;letter-spacing:-.5px;margin:4px 0}.catalog-head p{font-size:12px;color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}.product{background:white;border:1px solid var(--line);border-radius:17px;overflow:hidden;min-width:0;transition:transform .18s,box-shadow .18s}.product:hover{transform:translateY(-2px);box-shadow:0 10px 28px #1b2b4510}.photo{position:relative;background:#f0f1f2;aspect-ratio:1/1.02;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover;display:block}.photo .category-tag{position:absolute;left:10px;top:10px;background:#ffffffeb;border-radius:20px;padding:5px 8px;font-size:9px;font-weight:800;color:#5c6471}
+.product-info{padding:12px}.product-name{font-size:13px;font-weight:750;line-height:1.35;min-height:36px;margin:5px 0 8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.price-line{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}.price{font-size:18px;font-weight:900;letter-spacing:-.4px}.old{font-size:11px;color:#a1a6af;text-decoration:line-through}.meta{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #f0f1f3;padding-top:10px;margin-top:10px;color:var(--muted);font-size:10px;gap:8px}.detail-btn{border:0;background:var(--blue-soft);color:var(--blue);border-radius:9px;padding:8px 10px;font-size:11px;font-weight:850;cursor:pointer}
+.empty{background:white;border:1px dashed #d9dee8;border-radius:16px;padding:34px;text-align:center;color:var(--muted);grid-column:1/-1}
+.notice{background:#fff;border:1px solid var(--line);border-radius:15px;padding:15px 17px;margin-top:26px;color:#707887;font-size:11px}
+.bottom-nav{position:fixed;z-index:10;left:0;right:0;bottom:0;background:#ffffffed;backdrop-filter:blur(14px);border-top:1px solid var(--line);display:none;padding:9px max(12px,env(safe-area-inset-right)) calc(9px + env(safe-area-inset-bottom));grid-template-columns:repeat(5,1fr)}
+.nav-item{display:flex;flex-direction:column;align-items:center;gap:4px;color:#818895;font-size:10px;font-weight:700}.nav-item svg{width:20px;height:20px}.nav-item.current{color:var(--blue)}
+.modal{display:none;position:fixed;inset:0;background:#10152299;z-index:30;padding:18px;align-items:center;justify-content:center}.modal.open{display:flex}.dialog{width:min(780px,100%);max-height:92vh;overflow:auto;background:white;border-radius:22px;display:grid;grid-template-columns:1fr 1fr;position:relative}.dialog-image{background:#f1f2f3;min-height:330px}.dialog-image img{width:100%;height:100%;object-fit:contain}.dialog-content{padding:26px}.close{position:absolute;right:13px;top:13px;border:0;background:#f1f3f6;border-radius:50%;width:35px;height:35px;font-size:18px;cursor:pointer}.dialog h2{font-size:22px;line-height:1.25;margin:9px 34px 12px 0}.dialog-price{font-size:25px;font-weight:900}.facts{display:grid;gap:10px;margin:20px 0}.fact{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:9px;font-size:12px}.fact span:first-child{color:var(--muted)}.supplier-link{display:inline-block;background:var(--ink);color:white;border-radius:11px;padding:12px 15px;font-weight:800;font-size:12px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.shell{padding:0 13px 105px}header{height:64px}.page-intro{align-items:flex-start;flex-direction:column;padding:24px 0 16px}.hero{padding:20px;border-radius:19px}.hero-mark{display:none}.levels{gap:6px}.level{padding:11px 7px;text-align:center}.level.active{padding:10px 6px}.level strong{font-size:11px}.level small{font-size:9px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.photo{aspect-ratio:1/1.08}.product-info{padding:10px}.product-name{font-size:12px;min-height:34px}.price{font-size:16px}.toolbar{margin-top:12px}.count{font-size:10px}.bottom-nav{display:grid}.dialog{grid-template-columns:1fr;max-width:430px}.dialog-image{height:240px;min-height:0}.dialog-content{padding:19px}.dialog h2{font-size:19px}.notice{margin-bottom:8px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header>
+<a class="brand" href="/demo/niveau-1.html">sheen<span>global</span></a>
+<div class="head-right"><span class="demo">ESPACE DÉMO</span><div class="avatar" aria-label="Profil">U</div></div>
+</header>
+<section class="page-intro">
+<div><div class="eyebrow">ESPACE COMMERCIAL</div><h1>Catalogue des produits</h1><p class="sub">Explorez les articles disponibles dans votre niveau d'accès. Retrouvez les informations essentielles de chaque produit avant de poursuivre.</p></div>
+<span class="level-pill" id="currentLevel">● Niveau 1 actif</span>
+</section>
+<section class="hero">
+<div><div class="eyebrow" style="color:#a9bce8">VOTRE SÉLECTION</div><h2>Découvrez les produits SheenGlobal.</h2><p id="heroText">20 articles sélectionnés pour le premier niveau.</p></div>
+<div class="hero-mark" aria-hidden="true">◇</div>
+</section>
+<section aria-label="Niveaux d'accès">
+<div class="eyebrow">VOTRE PARCOURS</div>
+<div class="levels" id="levels">
+<button class="level active" data-level="1"><strong>Niveau 01</strong><small>Actif · 20 produits</small></button>
+<button class="level" data-level="2" disabled><strong>Niveau 02</strong><small>Prochainement</small></button>
+<button class="level" data-level="3" disabled><strong>Niveau 03</strong><small>Prochainement</small></button>
+<button class="level" data-level="4" disabled><strong>Niveau 04</strong><small>Prochainement</small></button>
+<button class="level" data-level="5" disabled><strong>Niveau 05</strong><small>Prochainement</small></button>
+</div>
+</section>
+<section id="catalogue">
+<div class="catalog-head"><div><div class="eyebrow">NIVEAU 01</div><h2>Les produits accessibles</h2><p>Les 20 premiers articles du catalogue de référence.</p></div><span class="count" id="resultCount">Chargement…</span></div>
+<div class="toolbar"><label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="search" type="search" placeholder="Rechercher un produit…" autocomplete="off"></label></div>
+<div class="filters" id="filters" aria-label="Filtrer par catégorie">
+<button class="filter active" data-cat="Tous">Tous</button>
+<button class="filter" data-cat="Enfants & Bébé">Enfants &amp; Bébé</button>
+<button class="filter" data-cat="Femme">Femme</button>
+<button class="filter" data-cat="Homme">Homme</button>
+<button class="filter" data-cat="Prêt-à-porter">Prêt-à-porter</button>
+</div>
+<div class="grid" id="productsGrid" aria-live="polite"><div class="empty">Chargement du catalogue…</div></div>
+</section>
+<div class="notice"><strong>Version de démonstration.</strong> Cette page présente le catalogue et ses informations. Les paiements, achats, participations, stocks et opérations ne sont pas activés ici. Les prix sont affichés dans la devise source du catalogue (USD) ; aucune conversion en FC n'est appliquée.</div>
+</div>
+<nav class="bottom-nav" aria-label="Navigation principale">
+<a class="nav-item" href="/demo/niveau-1.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1z"/></svg>Accueil</a>
+<a class="nav-item current" href="/produits.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>Produits</a>
+<a class="nav-item" href="#" aria-disabled="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg>Portefeuille</a>
+<a class="nav-item" href="#" aria-disabled="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 7h14l-4-4"/><path d="M21 7H7a4 4 0 0 0-4 4v2"/><path d="m17 17H3l4 4"/><path d="M3 17h14a4 4 0 0 0 4-4v-2"/></svg>Opérations</a>
+<a class="nav-item" href="#" aria-disabled="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Profil</a>
+</nav>
+<div class="modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalName">
+<div class="dialog"><button class="close" id="closeModal" aria-label="Fermer">×</button><div class="dialog-image"><img id="modalImage" alt=""></div><div class="dialog-content"><div class="eyebrow" id="modalCategory"></div><h2 id="modalName"></h2><div class="dialog-price" id="modalPrice"></div><div class="facts" id="modalFacts"></div><a class="supplier-link" id="supplierLink" href="#" target="_blank" rel="noopener">Voir la fiche source ↗</a></div></div>
+</div>
+<script>
+const DATA_URL='./LISTE%20DES%20ELEMENTS/produits.json';
+const IMAGE_ROOT='./LISTE%20DES%20ELEMENTS/';
+let catalogue=[],selectedCategory='Tous';
+const $=id=>document.getElementById(id);
+const money=(v,c='USD')=>new Intl.NumberFormat('fr-FR',{style:'currency',currency:c,maximumFractionDigits:2}).format(Number(v));
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function visibleProducts(){const q=$('search').value.trim().toLocaleLowerCase('fr');return catalogue.slice(0,20).filter(p=>(selectedCategory==='Tous'||p.categorie_racine===selectedCategory)&&(!q||p.nom.toLocaleLowerCase('fr').includes(q)||p.boutique.toLocaleLowerCase('fr').includes(q)||p.categorie.toLocaleLowerCase('fr').includes(q)));}
+function render(){const list=visibleProducts();$('resultCount').textContent=list.length+' / 20 produits';$('productsGrid').innerHTML=list.length?list.map(p=>'<article class="product"><div class="photo"><img loading="lazy" src="'+IMAGE_ROOT+esc(p.image)+'" alt="'+esc(p.nom)+'"><span class="category-tag">'+esc(p.categorie_racine)+'</span></div><div class="product-info"><div class="eyebrow">ARTICLE #'+String(p.ordre).padStart(3,'0')+'</div><div class="product-name">'+esc(p.nom)+'</div><div class="price-line"><span class="price">'+money(p.prix_reel,p.devise)+'</span>'+(p.prix_original?'<span class="old">'+money(p.prix_original,p.devise)+'</span>':'')+'</div><div class="meta"><span>MOQ : '+esc(p.moq)+'</span><button class="detail-btn" data-product="'+esc(p.produit_id)+'">Détails</button></div></div></article>').join(''):'<div class="empty">Aucun produit ne correspond à votre recherche.</div>';}
+function openProduct(id){const p=catalogue.find(x=>x.produit_id===id);if(!p)return;$('modalImage').src=IMAGE_ROOT+p.image;$('modalImage').alt=p.nom;$('modalCategory').textContent=p.categorie;$('modalName').textContent=p.nom;$('modalPrice').textContent=money(p.prix_reel,p.devise);$('modalFacts').innerHTML='<div class="fact"><span>Fournisseur</span><strong>'+esc(p.boutique)+'</strong></div><div class="fact"><span>Quantité minimale (MOQ)</span><strong>'+esc(p.moq)+'</strong></div><div class="fact"><span>Référence catalogue</span><strong>'+esc(p.ordre).padStart(3,'0')+'</strong></div><div class="fact"><span>Niveau</span><strong>01</strong></div>';$('supplierLink').href=p.url||'#';$('productModal').classList.add('open');document.body.style.overflow='hidden';}
+function closeModal(){$('productModal').classList.remove('open');document.body.style.overflow='';}
+$('search').addEventListener('input',render);
+$('filters').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(!b)return;selectedCategory=b.dataset.cat;document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('active',x===b));render();});
+$('productsGrid').addEventListener('click',e=>{const b=e.target.closest('[data-product]');if(b)openProduct(b.dataset.product);});
+$('closeModal').addEventListener('click',closeModal);
+$('productModal').addEventListener('click',e=>{if(e.target===$('productModal'))closeModal();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+fetch(DATA_URL).then(r=>{if(!r.ok)throw new Error('Catalogue indisponible');return r.json();}).then(data=>{catalogue=data.filter(p=>Number(p.ordre)>=1&&Number(p.ordre)<=20).sort((a,b)=>a.ordre-b.ordre);render();}).catch(()=>{$('resultCount').textContent='Catalogue indisponible';$('productsGrid').innerHTML='<div class="empty">Impossible de charger le catalogue. Veuillez réessayer plus tard.</div>';});
+</script>
+</body></html>
